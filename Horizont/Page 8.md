@@ -7,7 +7,7 @@ share: true
 Nelu and the Mad Beers, her group of 11 men aged between 17 and 68, are walking alongside a road leading to one of Dogelia’s military depots.  
   
 11:11  
-Nelu’s yellow side of her birthmark begins illuminating.[^1]  
+Nelu’s yellow birthmark begins illuminating.[^1]  
   
 Nelu: Doktor. \<Get everyone ready.>  
   

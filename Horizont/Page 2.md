@@ -6,33 +6,33 @@ share: true
   
 ---  
   
-To recapitulate, there are 2 individuals designated ’Tatty’ and ‘Eepy’. Tatty is inside a glass cylinder submerged in a clear liquid and is wearing a mask equipped with an endotracheal tube. Eepy is lying back on a table with electrodes attached to her scalp, the electrodes are connected to a galvanometer.[^2] Tatty and Eepy are unconscious.  
+To recapitulate, there are 2 individuals designated ’Tats’ and ‘Eepy’. Tats is inside a glass cylinder submerged in a clear liquid and is wearing a mask equipped with an endotracheal tube. Eepy is lying back on a table with electrodes attached to her scalp, the electrodes are connected to a galvanometer.[^2] Tats and Eepy are unconscious.  
   
 ---  
   
-Tatty wakes up inside her containment for the very first time. Tatty’s first reaction to waking up is looking at Eepy for a period of 5 hours, 16 minutes, and 40 seconds. Tatty had done nothing else during that time except watching Eepy.  
-After that period, Tatty looked at her hands and, similar to that of a toddler, began making gestures. Tatty then pressed her hands onto the glass containing her and began watching Eepy for the remainder of the day.  
+Tats wakes up inside her containment for the very first time. Tats’ first reaction to waking up is looking at Eepy for a period of 5 hours, 16 minutes, and 40 seconds. Tats had done nothing else during that time except watching Eepy.  
+After that period, Tats looked at her hands and, similar to that of a toddler, began making gestures. Tats then pressed her hands onto the glass containing her and began watching Eepy for the remainder of the day.  
   
 # 26·10·1126  
 04:16  
-Josef Menzel enters the room where Tatty and Eepy reside in. He notices that Tatty has woken up, he runs medical checks on Eepy. Tatty is slapping at the glass, her reaction is presumed to be distress. Her action turns from slapping to pounding before falling asleep due to an automatic administration of anesthesia.  
+Josef Menzel enters the room where Tats and Eepy reside in. He notices that Tats has woken up, he runs medical checks on Eepy. Tats is slapping against the glass, presumed to be distress. Her action turns from slapping to pounding before falling asleep due to an automatic administration of anesthesia.  
   
 15:44  
-Tatty wakes up to see Josef absent. Tatty stares at Eepy for the remainder of the day.  
+Tats wakes up to see Josef absent. Tats stares at Eepy for the remainder of the day.  
   
 # 27·10·1126  
 04:02  
-Josef enters the room and Tatty averts her attention from Eepy to Josef. Josef puts his bag on a desk and opens it, revealing the following: documents, blank papers, picture books, and a pen.  
+Josef enters the room and Tats averts her attention from Eepy to Josef. Josef puts his bag on a desk and opens it, revealing the following: documents, blank papers, picture books, and a pen.  
   
-Josef approaches the containment for Tatty and puts his right hand on the glass. After a pause, Tatty responds by pressing her left hand on the same place Josef is pressing. Tatty then pressed her right hand and Josef responds by pressing his left hand on where Tatty’s right hand is placing.  
+Josef approaches the containment for Tats and puts his right hand on the glass. After a pause, Tats responds by pressing her left hand on the same place Josef is pressing. Tats then pressed her right hand and Josef responds by pressing his left hand on where Tats’ right hand is placing.  
   
-Josef finishes the moment, heads to his desk and begins writing ‘Kell‘ on a blank paper. Josef approaches Tatty again and shows the writing on the paper. Tatty tilted her head in confusion. Josef points at the writing then at Tatty. Tatty points at herself. Josef nodded and did the same gesture again and again.  
+Josef finishes the moment, heads to his desk and begins writing ‘Kell‘ on a blank paper. Josef approaches Tats again and shows the writing on the paper. Tats tilted her head in confusion. Josef points at the writing then at Tats. Tats points at herself. Josef nodded and did the same gesture again and again.  
   
-Josef heads to his desk again and wrote ‘Ren‘ on the other side of the paper. Josef approaches Eepy and did the same gesture. It seems that Tatty understands this interaction.  
+Josef heads to his desk again and wrote ‘Ren‘ on the other side of the paper. Josef approaches Eepy and did the same gesture. It seems that Tats understands this interaction.  
   
 ---  
   
-Tatty and Eepy are now designated ’Kell’ and ’Ren’.  
+Tats and Eepy are now designated ’Kell’ and ’Ren’.  
   
 ---  
   
@@ -79,7 +79,7 @@ Josef, Kell, and Ren arrived at an elevator.
   
 Josef: <Step inside, Kell.>  
   
-Josef pulls Kell inside the elevator and pushes a button labeled \<EG> which prompted the doors to close and the elevator to rise.  
+Josef pulls Kell inside the elevator and pushes a button whose label resembles the letters “EG” which prompted the doors to close and the elevator to rise.  
   
 Kell: <What’s this, Papa?>  
   

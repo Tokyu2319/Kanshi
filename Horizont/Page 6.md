@@ -191,7 +191,7 @@ Ren smiles and then giggles.
   
 Kell: <I’m saying—>  
   
-Kell lets out an adorable laugh. Ren bursts into laughter.  
+Kell lets out a giggle. Ren bursts into laughter.  
   
 18:07  
 Kell and Ren recovers from the moment of joy.  

@@ -18,5 +18,5 @@ Of particular significance, multiple specimens have demonstrated continued locom
   
 The ecological consequences of this phenomenon appear substantial. Affected organisms demonstrate altered predatory behaviour, diminished avoidance of injury, and anomalous survivability, potentially disrupting established food webs and species interactions throughout the biosphere. The long-term effects on population dynamics, reproductive behaviour, ecological stability, and the continued viability of unaffected species appear hopeless.  
   
-[^1]: Affected specimens within the families Troodontidae, Dromaeosauridae, Ornithurae, Tyrannosauridae, Oviraptoridae, Hadrosauridae have had the slowest decay rate.  
+[^1]: Affected specimens belonging to Troodontidae, Dromaeosauridae, Ornithurae, Oviraptoridae, and Hadrosauridae, as well as Tyrannosauridae individuals aged between 29 and 34 years, have exhibited the slowest observed rates of decomposition.  
 [^2]: Affected specimens who commonly eat other animals have been observed consuming plant matter.

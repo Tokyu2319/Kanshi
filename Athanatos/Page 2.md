@@ -68,7 +68,8 @@ Unit-2 Officer: <Understood.>
 08:42  
 The prison’s on-site medical staff arrive at the scene with a gurney. They are designated as Medic 1 and Medic 2. The external ambulance has not yet arrived.  
   
-Officer 2:   
+Officer 2: \<Inmate is secure.>  
+  
 Medic 1 puts on his gloves and medical mask. He also offers protective equipment to each officer.  
   
 Medic 1: <Yeah. We’ll take it from here.>  
@@ -115,7 +116,7 @@ A red marking appears on Medic 1’s chest. The marking does not resemble a birt
   
 Medic 1 suddenly lunges forward and strikes his head against Medic 2’s, disorienting him.  
   
-Medic 2: [Grunting] <Pete! No—!>  
+Medic 2: [Grunting] <Jason! No—!>  
   
 Medic 1 stands up and attacks Medic 2, who is still on the ground. He repeatedly kicks Medic 2, severely wounding him and knocking him unconscious.  
   

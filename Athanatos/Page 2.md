@@ -25,18 +25,18 @@ It is speculated that Horrorphilic and exploratory Sabitha may have tampered wit
   
 ---  
   
-Officer 1: <Oh, Lord. Hey, get your (electrical) weapon ready.>[^3]  
+Officer 1: <Oh, Lord. Hey, get your non-lethal ready.>[^3]  
   
 Officer 2: <Affirmative. I’ll let the others know.>  
   
-Both officers ready their electrical weapons. Officer 2 takes out his handheld transceiver.  
+Both officers holster their OC sprays. Officer 2 takes out his handheld transceiver.  
   
 08:36  
-The door bursts open, and IC rapidly approaches Officer 1. Officer 1 deploys his EW, and the barbed metal probes strike IC. IC collapses and begins salivating.  
+The door bursts open, and IC rapidly approaches Officer 1. Officer 1 deploys his OC spray on IC. IC stumbles, collapses and begins salivating.  
   
-Officer 1 stops the electrical discharge, puts on his gloves, and restrains IC with handcuffs. He also assesses IC’s responsiveness.  
+Both officers put on their gloves, and restrain IC with handcuffs. Officer 1 assesses IC’s responsiveness.  
   
-Officer 1: <He’s zooked.>  
+Officer 1: <He’s slobbering..>  
   
 Officer 2: <Is that… madness? Where’d he even get it?>[^4]  
   
@@ -87,7 +87,7 @@ Medic 2: <Control, this is EMS. Inmate has knocked an officer unconscious. The s
   
 Prison control: <Copy. Additional units will be arriving at your location.>  
   
-Officer 2 pushes IC away and attempts to deploy his EW. IC recovers from the push and closes the distance between them, knocking Officer 2 to the ground. IC proceeds to mount Officer 2 and begins striking him. Officer 2 eventually loses consciousness.  
+Officer 2 pushes IC away and equips his baton. IC recovers from the push and closes the distance between them, knocking Officer 2 to the ground and making him lose hold of his baton. IC proceeds to mount Officer 2 and begins striking him. Officer 2 eventually loses consciousness.  
   
 Officer 1 and Officer 2 remain incapacitated at the scene.  
   
@@ -152,6 +152,6 @@ From now on, affected specimens will be referred to as **zombies** irrespective 
   
 [^1]: Dates follow the **Gorothy calendar**, which consists of 13 months per year, each containing 25 days. Dates are written in day-month-year format.  
 [^2]: The **corpus** is the physical body of a being.  
-[^3]: An **electrical weapon** (**EW**) is a less-lethal weapon that functions by delivering an electric shock to temporarily immobilize a target.  
+[^3]: An **oleoresin capsicum spray** (**OC spray**), is a non-lethal weapon which irritates the eyes to cause them to close, bringing temporary blindness.  
 [^4]: The officer uses the term *aliasi* (/a.liˈa.si/;phonetic rendering), which is transcribed here as madness, its closest English equivalent. It refers to this world’s lyssavirus infection.  
 [^5]: Applying pressure to the neck using a knee, particularly when restraining someone in a face-up position, is strictly prohibited due to the risk of airway obstruction, vascular injury, and death. Officer 4’s attempt can be seen as an act of desperation.

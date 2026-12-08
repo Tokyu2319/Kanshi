@@ -32,13 +32,13 @@ Officer 2: <Affirmative. I’ll let the others know.>
 Both officers holster their OC sprays. Officer 2 takes out his handheld transceiver.  
   
 08:36  
-The door bursts open, and IC rapidly approaches Officer 1. Officer 1 deploys his OC spray on IC. IC stumbles, collapses and begins salivating.  
+The door bursts open, and IC rapidly approaches Officer 1. Officer 1 deploys his OC spray on IC. IC stumbles, collapses and begins salivating.[^4]  
   
 Both officers put on their gloves, and restrain IC with handcuffs. Officer 1 assesses IC’s responsiveness.  
   
 Officer 1: <He’s slobbering..>  
   
-Officer 2: <Is that… madness? Where’d he even get it?>[^4]  
+Officer 2: <Is that… madness? Where’d he even get it?>[^5]  
   
 ---  
   
@@ -124,7 +124,7 @@ The officers notice Medic 1’s behaviour and attempt to restrain him. Officer 3
   
 Officer 3: <God damn it!>  
   
-Officer 4 leaves Officer 5 to maintain control of IC and assists Officer 3 by applying downward knee pressure to Medic 1’s throat, effectively choking him.[^5]  
+Officer 4 leaves Officer 5 to maintain control of IC and assists Officer 3 by applying downward knee pressure to Medic 1’s throat, effectively choking him.[^6]  
   
 Officer 5 finishes securing IC and helps the other officers restrain Medic 1. Medic 1 is pinned down by pressure applied to his throat, arms, and lower body.  
   
@@ -153,5 +153,6 @@ From now on, affected specimens will be referred to as **zombies** irrespective 
 [^1]: Dates follow the **Gorothy calendar**, which consists of 13 months per year, each containing 25 days. Dates are written in day-month-year format.  
 [^2]: The **corpus** is the physical body of a being.  
 [^3]: An **oleoresin capsicum spray** (**OC spray**), is a non-lethal weapon which irritates the eyes to cause them to close, bringing temporary blindness.  
-[^4]: The officer uses the term *aliasi* (/a.liˈa.si/;phonetic rendering), which is transcribed here as madness, its closest English equivalent. It refers to this world’s lyssavirus infection.  
-[^5]: Applying pressure to the neck using a knee, particularly when restraining someone in a face-up position, is strictly prohibited due to the risk of airway obstruction, vascular injury, and death. Officer 4’s attempt can be seen as an act of desperation.
+[^4]: IC is oblivious to pain; the irritant may have caused involuntary eye closure and swelling.  
+[^5]: The officer uses the term *aliasi* (/a.liˈa.si/;phonetic rendering), which is transcribed here as madness, its closest English equivalent. It refers to this world’s lyssavirus infection.  
+[^6]: Applying pressure to the neck using a knee, particularly when restraining someone in a face-up position, is strictly prohibited due to the risk of airway obstruction, vascular injury, and death. Officer 4’s attempt can be seen as an act of desperation.

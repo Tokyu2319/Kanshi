@@ -17,7 +17,7 @@ However, when Jason was discovered at 15:44 on the same day, his physical appear
   
 ---  
   
-![Voting record](/LAV.svg)  
+![Voting record](/Athanatos/Library assets/LAV.svg)  
   
 ---  
   

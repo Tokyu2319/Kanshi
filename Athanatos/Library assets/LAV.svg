@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="1200"
-     viewBox="0 0 1200 1200">
+     width="1200" height="1320"
+     viewBox="0 0 1200 1320">
 
   <!-- Background -->
   <rect width="100%" height="100%" fill="#ffffff"/>
@@ -209,5 +209,25 @@
         fill="#168b43">
     ● VERIFIED
   </text>
+  
+<!-- Motto -->
+  <g text-anchor="middle">
+    <text x="600" y="1210"
+          class="motto-arabic"
+          direction="rtl"
+          unicode-bidi="embed">
+      طَلَبُ الْعِلْمِ لَا يَنْتَهِي
+    </text>
 
+    <text x="600" y="1245"
+          class="motto-transliteration">
+      Ṭalab al-ʿilmi lā yantahī
+    </text>
+
+    <text x="600" y="1275"
+          class="motto-translation">
+      "The pursuit of knowledge never ends."
+    </text>
+  </g>
+     
 </svg>

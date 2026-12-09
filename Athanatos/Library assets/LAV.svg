@@ -78,15 +78,19 @@
     </text>
   </g>
 
-  <!-- Motion -->
+    <!-- Motion -->
   <text x="40" y="225" class="heading">Motion</text>
 
-  <text x="40" y="285" class="description">
-    Authorization to contain Theta-P, rectify the consequences of its unauthorized release, and 
+  <text x="40" y="280" class="description">
+    Authorization to contain Theta-P, rectify the consequences
   </text>
 
-  <text x="40" y="285" class="description">
-    formally introduce ourselves to the sapient inhabitants of Tradat.
+  <text x="40" y="320" class="description">
+    of its unauthorized release, and formally introduce
+  </text>
+
+  <text x="40" y="360" class="description">
+    ourselves to the sapient inhabitants of Tradat.
   </text>
      
   <!-- Voter Participation -->

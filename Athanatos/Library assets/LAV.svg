@@ -213,11 +213,11 @@
         class="line"/>
 
   <!-- Verification -->
-  <text x="40" y="1160" class="muted">
+  <text x="40" y="1165" class="muted">
     Verification status
   </text>
 
-  <text x="1160" y="1160"
+  <text x="1160" y="1165"
         text-anchor="end"
         font-size="22"
         font-weight="bold"
@@ -232,19 +232,19 @@
 
   <!-- Motto -->
   <g text-anchor="middle">
-    <text x="600" y="1250"
+    <text x="600" y="1260"
           class="motto-arabic"
           direction="rtl"
           unicode-bidi="embed">
       طَلَبُ الْعِلْمِ لَا يَنْتَهِي
     </text>
 
-    <text x="600" y="1290"
+    <text x="600" y="1300"
           class="motto-transliteration">
       Ṭalab al-ʿilmi lā yantahī
     </text>
 
-    <text x="600" y="1325"
+    <text x="600" y="1335"
           class="motto-translation">
       "The pursuit of knowledge never ends."
     </text>

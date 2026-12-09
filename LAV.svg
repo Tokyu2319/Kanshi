@@ -19,6 +19,29 @@
     .track { fill: #dedede; }
   </style>
 
+<!-- Document Header -->
+<g text-anchor="middle" fill="#242424">
+  <text x="600" y="65"
+        font-size="30"
+        font-weight="bold"
+        direction="rtl">
+    LIBRARY ALHAZEN
+  </text>
+
+  <text x="600" y="110"
+        font-size="30"
+        font-weight="bold"
+        direction="rtl">
+    OFFICIAL VOTING RECORD
+  </text>
+
+  <text x="600" y="145"
+        font-size="17"
+        direction="rtl">
+    REFERENDUM № 002-θ
+  </text>
+</g>
+     
   <!-- Motion -->
   <text x="40" y="65" class="heading">Motion</text>
   <text x="40" y="125" class="description">
@@ -79,15 +102,6 @@
   </text>
 
   <line x1="40" y1="950" x2="1160" y2="950" class="line"/>
-
-  <!-- Classification -->
-  <text x="40" y="1010" class="muted">
-    Record classification
-  </text>
-  <text x="1160" y="1010" text-anchor="end"
-        font-size="27" font-weight="bold">
-    LEVEL 5 / TOP SECRET
-  </text>
 
   <!-- Verification -->
   <text x="40" y="1060" class="muted">

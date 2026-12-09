@@ -18,11 +18,3 @@ However, when Jason was discovered at 15:44 on the same day, his physical appear
 ---  
   
 ![Voting record](../Athanatos/Library%20assets/Referendum_002-θ_Voting_Record.svg)  
-  
----  
-  
-<div align="center">  
-  <h3 dir="rtl">طَلَبُ الْعِلْمِ لَا يَنْتَهِي</h3>  
-  <p>Ṭalab al-ʿilmi lā yantahī</p>  
-  <p>"The pursuit of knowledge never ends."</p>  
-</div>

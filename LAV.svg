@@ -1,0 +1,102 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="1080"
+     viewBox="0 0 1200 1080">
+
+  <style>
+    text {
+      font-family: Arial, Helvetica, sans-serif;
+      fill: #242424;
+    }
+    .heading { font-size: 30px; font-weight: bold; }
+    .description { font-size: 28px; }
+    .number { font-size: 52px; font-weight: bold; }
+    .muted { fill: #777777; font-size: 23px; }
+    .result { font-size: 29px; }
+    .total { font-size: 29px; }
+    .line { stroke: #cccccc; stroke-width: 1; }
+    .track { fill: #dedede; }
+  </style>
+
+  <!-- Motion -->
+  <text x="40" y="65" class="heading">Motion</text>
+  <text x="40" y="125" class="description">
+    Authorisation of the deployment of Protocol Ω
+  </text>
+  <text x="40" y="165" class="description">
+    across all Foundation installations.
+  </text>
+
+  <!-- Voter participation -->
+  <text x="40" y="235" class="heading">Voter participation</text>
+  <text x="40" y="310" class="number">1,000,000</text>
+  <text x="40" y="355" class="muted">Registered voters</text>
+
+  <line x1="40" y1="405" x2="1160" y2="405" class="line"/>
+
+  <!-- Results -->
+  <text x="40" y="475" class="heading">Results</text>
+
+  <!-- YEA -->
+  <text x="40" y="535" class="result">YEA</text>
+  <text x="1160" y="535" class="total" text-anchor="end">
+    385,000 (38.500%)
+  </text>
+  <rect x="40" y="555" width="1120" height="17" rx="9" class="track"/>
+  <rect x="40" y="555" width="431.2" height="17" rx="9" fill="#19a45b"/>
+
+  <!-- NAY -->
+  <text x="40" y="625" class="result">NAY</text>
+  <text x="1160" y="625" class="total" text-anchor="end">
+    545,000 (54.500%)
+  </text>
+  <rect x="40" y="645" width="1120" height="17" rx="9" class="track"/>
+  <rect x="40" y="645" width="610.4" height="17" rx="9" fill="#dc2929"/>
+
+  <!-- ABSTAIN -->
+  <text x="40" y="715" class="result">ABSTAIN</text>
+  <text x="1160" y="715" class="total" text-anchor="end">
+    70,000 (7.000%)
+  </text>
+  <rect x="40" y="735" width="1120" height="17" rx="9" class="track"/>
+  <rect x="40" y="735" width="78.4" height="17" rx="9" fill="#9ca3af"/>
+
+  <line x1="40" y1="790" x2="1160" y2="790" class="line"/>
+
+  <!-- Final outcome -->
+  <text x="40" y="855" class="heading">Final outcome</text>
+
+  <rect x="930" y="820" width="230" height="42" rx="21"
+        fill="#fce8e8"/>
+  <text x="1045" y="848" text-anchor="middle"
+        font-size="20" font-weight="bold" fill="#d93030">
+    NOT APPROVED
+  </text>
+
+  <text x="40" y="910" class="muted">
+    The motion failed to obtain a majority of votes cast.
+  </text>
+
+  <line x1="40" y1="950" x2="1160" y2="950" class="line"/>
+
+  <!-- Classification -->
+  <text x="40" y="1010" class="muted">
+    Record classification
+  </text>
+  <text x="1160" y="1010" text-anchor="end"
+        font-size="27" font-weight="bold">
+    LEVEL 5 / TOP SECRET
+  </text>
+
+  <!-- Verification -->
+  <text x="40" y="1060" class="muted">
+    Verification status
+  </text>
+  <rect x="1000" y="1032" width="160" height="38" rx="19"
+        fill="#e5f5e9"/>
+  <text x="1080" y="1058" text-anchor="middle"
+        font-size="20" font-weight="bold" fill="#168b43">
+    VERIFIED
+  </text>
+
+</svg>

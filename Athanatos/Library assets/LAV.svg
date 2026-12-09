@@ -82,9 +82,13 @@
   <text x="40" y="225" class="heading">Motion</text>
 
   <text x="40" y="285" class="description">
-    Authorization to contain Theta-P, rectify the consequences of its unauthorized release, and formally introduce ourselves to the sapient inhabitants of Tradat.
+    Authorization to contain Theta-P, rectify the consequences of its unauthorized release, and 
   </text>
 
+  <text x="40" y="285" class="description">
+    formally introduce ourselves to the sapient inhabitants of Tradat.
+  </text>
+     
   <!-- Voter Participation -->
   <text x="40" y="405" class="heading">
     Voter participation

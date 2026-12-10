@@ -1,0 +1,32 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f4f5f7"/>
+  <rect x="65" y="40" width="670" height="520" rx="8" fill="#ffffff"/>
+  <text x="105" y="95" font-family="Arial" font-size="25" font-weight="bold" fill="#202a36">FORMAL EMAIL</text>
+  <line x1="105" y1="115" x2="695" y2="115" stroke="#d5dbe2"/>
+
+  <g font-family="Arial" font-size="15" fill="#333333">
+    <text x="105" y="155">To: recipient@example.com</text>
+    <text x="105" y="185">Subject: Formal Request for a Meeting</text>
+  </g>
+
+  <line x1="105" y1="205" x2="695" y2="205" stroke="#e2e5e9"/>
+
+  <g font-family="Arial" font-size="16" fill="#333333">
+    <text x="105" y="250">Dear Mr./Ms. [Recipient's Name],</text>
+
+    <text x="105" y="295">I hope this email finds you well.</text>
+
+    <text x="105" y="335">I am writing to respectfully request a meeting</text>
+    <text x="105" y="360">to discuss [subject or purpose of the meeting].</text>
+
+    <text x="105" y="405">Please let me know your availability at your</text>
+    <text x="105" y="430">earliest convenience. I would appreciate the</text>
+    <text x="105" y="455">opportunity to discuss this matter further.</text>
+
+    <text x="105" y="495">Thank you for your time and consideration.</text>
+
+    <text x="105" y="530">Yours sincerely,</text>
+    <text x="105" y="553" font-weight="bold">[Your Full Name]</text>
+  </g>
+</svg>

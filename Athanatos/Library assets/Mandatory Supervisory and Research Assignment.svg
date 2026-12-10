@@ -21,7 +21,7 @@
   <!-- Email details -->
   <g font-family="Arial, sans-serif" font-size="15" fill="#333333">
     <text x="100" y="205">To: @Tainted_sharp_and_deadly_Sabitha</text>
-    <text x="100" y="237">Subject: Mandatory Supervisory and Research Assignment</text>
+    <text x="100" y="237">Subject: Mandatory Supervisory and Scientific Research Assignment</text>
   </g>
 
   <line x1="100" y1="260" x2="700" y2="260"
@@ -38,60 +38,60 @@
 
     <!-- Paragraph 1 -->
     <text x="100" y="350">
-      Following the recent incident involving the unauthorized release of
+      In response to the recent incident involving the unauthorized release
     </text>
-    <text x="100" y="350" dx="0">
-      <tspan font-style="italic">Aphthamoeba cretacea</tspan>
+    <text x="100" y="372">
+      of <tspan font-style="italic">Aphthamoeba cretacea</tspan>
       <tspan> on Planet Tradat, and the subsequent administrative</tspan>
     </text>
-    <text x="100" y="395">
+    <text x="100" y="394">
       vote against external intervention, you are hereby assigned to
     </text>
-    <text x="100" y="417">
+    <text x="100" y="416">
       supervise Horrorphilic and exploratory Sabitha, effective immediately.
     </text>
 
     <!-- Paragraph 2 -->
-    <text x="100" y="462">
-      Your responsibilities shall include overseeing their activities and
+    <text x="100" y="461">
+      Your responsibilities shall include overseeing her activities and
     </text>
-    <text x="100" y="484">
-      working jointly with them to document the progression of
+    <text x="100" y="483">
+      collaborating with her to document the progression of
       <tspan font-style="italic"> Aphthamoeba</tspan>
     </text>
-    <text x="100" y="506">
+    <text x="100" y="505">
       <tspan font-style="italic">cretacea</tspan><tspan>, its effects on the planet's inhabitants, and the</tspan>
     </text>
-    <text x="100" y="528">
+    <text x="100" y="527">
       resulting environmental and societal changes.
     </text>
 
     <!-- Paragraph 3 -->
-    <text x="100" y="573">
+    <text x="100" y="572">
       Please be advised that Horrorphilic and exploratory Sabitha remains
     </text>
-    <text x="100" y="595">
+    <text x="100" y="594">
       under administrative review pending a determination of appropriate
     </text>
-    <text x="100" y="617">
+    <text x="100" y="616">
       disciplinary action. Until such a determination has been made, you
     </text>
-    <text x="100" y="639">
+    <text x="100" y="638">
       are expected to ensure compliance with all applicable regulations
     </text>
-    <text x="100" y="661">
-      and the conditions of this assignment.
+    <text x="100" y="660">
+      and the terms of this assignment.
     </text>
 
     <!-- Paragraph 4 -->
-    <text x="100" y="706">
-      This assignment shall remain in effect until further notice or until
+    <text x="100" y="705">
+      This assignment shall remain in effect until either further notice or
     </text>
-    <text x="100" y="728">
-      Library Alhazen Administration issues a formal decision regarding
+    <text x="100" y="727">
+      a formal decision regarding the pending disciplinary matter is issued
     </text>
-    <text x="100" y="750">
-      the pending disciplinary matter.
+    <text x="100" y="749">
+      by Library Alhazen Administration.
     </text>
 
     <!-- Signature -->

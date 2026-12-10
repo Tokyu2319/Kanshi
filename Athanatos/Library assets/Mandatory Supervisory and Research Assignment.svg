@@ -1,6 +1,5 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     xmlns:xhtml="http://www.w3.org/1999/xhtml"
      width="800" height="1000" viewBox="0 0 800 1000">
 
   <rect width="800" height="1000" fill="#f1f2f4"/>
@@ -16,7 +15,8 @@
     </text>
   </g>
 
-  <line x1="100" y1="160" x2="700" y2="160" stroke="#cbd1d8" stroke-width="1.5"/>
+  <line x1="100" y1="160" x2="700" y2="160"
+        stroke="#cbd1d8" stroke-width="1.5"/>
 
   <!-- Email details -->
   <g font-family="Arial, sans-serif" font-size="15" fill="#333333">
@@ -24,62 +24,86 @@
     <text x="100" y="237">Subject: Mandatory Supervisory and Research Assignment</text>
   </g>
 
-  <line x1="100" y1="260" x2="700" y2="260" stroke="#e2e5e9"/>
+  <line x1="100" y1="260" x2="700" y2="260"
+        stroke="#e2e5e9"/>
 
   <!-- Email body -->
-     <foreignObject x="100" y="285" width="600" height="650">
-       <xhtml:div xmlns="http://www.w3.org/1999/xhtml"
-         style="
-           width: 600px;
-           font-family: Arial, sans-serif;
-           font-size: 15px;
-           line-height: 1.3;
-           color: #333333;
-           text-align: justify;
-           text-justify: inter-word;
-           overflow-wrap: normal;
-         ">
-     
-         <p style="margin: 0 0 14px 0; text-align: left;">
-           Dear Tainted, sharp, and deadly Sabitha,
-         </p>
-     
-         <p style="margin: 0 0 14px 0;">
-           Following the recent incident involving the unauthorized release of
-           <i>Aphthamoeba cretacea</i> on Planet Tradat, and the subsequent
-           administrative vote against external intervention, you are hereby
-           assigned to supervise Horrorphilic and exploratory Sabitha,
-           effective immediately.
-         </p>
-     
-         <p style="margin: 0 0 14px 0;">
-           Your responsibilities shall include overseeing their activities
-           and working jointly with them to document the progression of
-           <i>Aphthamoeba cretacea</i>, its effects on the planet's inhabitants,
-           and the resulting environmental and societal changes.
-         </p>
-     
-         <p style="margin: 0 0 14px 0;">
-           Please be advised that Horrorphilic and exploratory Sabitha
-           remains under administrative review pending a determination
-           of appropriate disciplinary action. Until such a determination
-           has been made, you are expected to ensure compliance with all
-           applicable regulations and the conditions of this assignment.
-         </p>
-     
-         <p style="margin: 0 0 14px 0;">
-           This assignment shall remain in effect until further notice or
-           until Library Alhazen Administration issues a formal decision
-           regarding the pending disciplinary matter.
-         </p>
-     
-         <p style="margin: 0; text-align: left;">
-           Respectfully,<br/>
-           Rakish, gripping, and neonatal Sabitha<br/>
-           Library Alhazen Administration
-         </p>
-     
-       </xhtml:div>
-     </foreignObject>
+  <g font-family="Arial, sans-serif"
+     font-size="15" fill="#333333">
 
+    <!-- Greeting -->
+    <text x="100" y="305" text-anchor="start">
+      Dear Tainted, sharp, and deadly Sabitha,
+    </text>
+
+    <!-- Paragraph 1 -->
+    <text x="100" y="350">
+      Following the recent incident involving the unauthorized release of
+    </text>
+    <text x="100" y="350" dx="0">
+      <tspan font-style="italic">Aphthamoeba cretacea</tspan>
+      <tspan> on Planet Tradat, and the subsequent administrative</tspan>
+    </text>
+    <text x="100" y="395">
+      vote against external intervention, you are hereby assigned to
+    </text>
+    <text x="100" y="417">
+      supervise Horrorphilic and exploratory Sabitha, effective immediately.
+    </text>
+
+    <!-- Paragraph 2 -->
+    <text x="100" y="462">
+      Your responsibilities shall include overseeing their activities and
+    </text>
+    <text x="100" y="484">
+      working jointly with them to document the progression of
+      <tspan font-style="italic"> Aphthamoeba</tspan>
+    </text>
+    <text x="100" y="506">
+      <tspan font-style="italic">cretacea</tspan><tspan>, its effects on the planet's inhabitants, and the</tspan>
+    </text>
+    <text x="100" y="528">
+      resulting environmental and societal changes.
+    </text>
+
+    <!-- Paragraph 3 -->
+    <text x="100" y="573">
+      Please be advised that Horrorphilic and exploratory Sabitha remains
+    </text>
+    <text x="100" y="595">
+      under administrative review pending a determination of appropriate
+    </text>
+    <text x="100" y="617">
+      disciplinary action. Until such a determination has been made, you
+    </text>
+    <text x="100" y="639">
+      are expected to ensure compliance with all applicable regulations
+    </text>
+    <text x="100" y="661">
+      and the conditions of this assignment.
+    </text>
+
+    <!-- Paragraph 4 -->
+    <text x="100" y="706">
+      This assignment shall remain in effect until further notice or until
+    </text>
+    <text x="100" y="728">
+      Library Alhazen Administration issues a formal decision regarding
+    </text>
+    <text x="100" y="750">
+      the pending disciplinary matter.
+    </text>
+
+    <!-- Signature -->
+    <text x="100" y="795" text-anchor="start">
+      Respectfully,
+    </text>
+    <text x="100" y="817" text-anchor="start">
+      Rakish, gripping, and neonatal Sabitha
+    </text>
+    <text x="100" y="839" text-anchor="start">
+      Library Alhazen Administration
+    </text>
+
+  </g>
 </svg>

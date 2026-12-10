@@ -218,7 +218,7 @@
         class="line"/>
 
   <!-- Verification -->
-  <text x="40" y="1165" class="muted">
+  <text x="40" y="1165" class="heading">
     Verification status
   </text>
 

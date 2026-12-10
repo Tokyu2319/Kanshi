@@ -1,4 +1,3 @@
-
 <svg xmlns="http://www.w3.org/2000/svg"
      xmlns:xhtml="http://www.w3.org/1999/xhtml"
      width="800" height="1000" viewBox="0 0 800 1000">
@@ -26,25 +25,25 @@
 
   <line x1="100" y1="260" x2="700" y2="260" stroke="#e2e5e9"/>
 
-  <!-- Automatically wrapped and justified email body -->
+  <!-- Email body -->
   <foreignObject x="100" y="295" width="600" height="650">
     <xhtml:div xmlns="http://www.w3.org/1999/xhtml"
       style="
         width: 600px;
         font-family: Arial, sans-serif;
         font-size: 16px;
-        line-height: 1.55;
+        line-height: 1.45;
         color: #333333;
         text-align: justify;
         text-justify: inter-word;
         overflow-wrap: normal;
       ">
 
-      <p style="margin: 0 0 27px 0; text-align: left;">
+      <p style="margin: 0 0 21px 0; text-align: left;">
         Dear Tainted, sharp, and deadly Sabitha,
       </p>
 
-      <p style="margin: 0 0 27px 0;">
+      <p style="margin: 0 0 21px 0;">
         Following the recent incident involving the unauthorized release of
         <i>Aphthamoeba cretacea</i> on Planet Tradat, and the subsequent
         administrative vote against external intervention, you are hereby
@@ -52,14 +51,14 @@
         effective immediately.
       </p>
 
-      <p style="margin: 0 0 27px 0;">
+      <p style="margin: 0 0 21px 0;">
         Your responsibilities shall include overseeing their activities
         and working jointly with them to document the progression of
         <i>Aphthamoeba cretacea</i>, its effects on the planet's inhabitants,
         and the resulting environmental and societal changes.
       </p>
 
-      <p style="margin: 0 0 27px 0;">
+      <p style="margin: 0 0 21px 0;">
         Please be advised that Horrorphilic and exploratory Sabitha
         remains under administrative review pending a determination
         of appropriate disciplinary action. Until such a determination
@@ -67,7 +66,7 @@
         applicable regulations and the conditions of this assignment.
       </p>
 
-      <p style="margin: 0 0 30px 0;">
+      <p style="margin: 0 0 22px 0;">
         This assignment shall remain in effect until further notice or
         until Library Alhazen Administration issues a formal decision
         regarding the pending disciplinary matter.

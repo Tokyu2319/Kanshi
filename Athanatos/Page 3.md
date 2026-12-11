@@ -11,3 +11,7 @@ The facility is currently being used to contain the affected population pending 
 ---  
   
 ![Voting record](../Athanatos/Library%20assets/Referendum_002-θ_Voting_Record.svg)  
+
+——-
+
+![MSSRA](../Athanatos/Library%20assets/MSSRA.svg)

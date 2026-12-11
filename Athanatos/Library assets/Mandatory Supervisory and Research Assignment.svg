@@ -1,109 +1,58 @@
-
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="800" height="1000" viewBox="0 0 800 1000">
+     width="800" height="1000" viewBox="0 0 800 1000" xmlns:c2pa="http://c2pa.org/manifest">
 
   <rect width="800" height="1000" fill="#f1f2f4"/>
   <rect x="55" y="35" width="690" height="930" rx="5" fill="#ffffff"/>
 
   <!-- Header -->
   <g font-family="Arial, sans-serif">
-    <text x="100" y="105" font-size="25" font-weight="bold" fill="#202a36">
-      LIBRARY ALHAZEN ADMINISTRATION
-    </text>
-    <text x="100" y="135" font-size="12" letter-spacing="2.2" fill="#858b94">
-      OFFICIAL ADMINISTRATIVE CORRESPONDENCE
-    </text>
+    <text x="100" y="105" font-size="25" font-weight="bold" fill="#202a36">LIBRARY ALHAZEN ADMINISTRATION</text>
+    <text x="100" y="133" font-size="12" letter-spacing="2.2" fill="#858b94">OFFICIAL ADMINISTRATIVE CORRESPONDENCE</text>
   </g>
 
-  <line x1="100" y1="160" x2="700" y2="160"
-        stroke="#cbd1d8" stroke-width="1.5"/>
+  <line x1="100" y1="160" x2="700" y2="160" stroke="#cbd1d8" stroke-width="1.5"/>
 
   <!-- Email details -->
-  <g font-family="Arial, sans-serif" font-size="15" fill="#333333">
-    <text x="100" y="205">To: @Tainted_sharp_and_deadly_Sabitha</text>
-    <text x="100" y="237">Subject: Mandatory Supervisory and Scientific Research Assignment</text>
+  <g font-family="Arial, sans-serif" font-size="15">
+    <text x="100" y="198" fill="#858b94">To</text>
+    <text x="172" y="198" fill="#333333">@Tainted_sharp_and_deadly_Sabitha</text>
+    <text x="100" y="226" fill="#858b94">Subject</text>
+    <text x="172" y="226" fill="#202a36" font-weight="bold">Mandatory Supervisory and Scientific Research Assignment</text>
   </g>
 
-  <line x1="100" y1="260" x2="700" y2="260"
-        stroke="#e2e5e9"/>
+  <line x1="100" y1="250" x2="700" y2="250" stroke="#e2e5e9"/>
 
-  <!-- Email body -->
-  <g font-family="Arial, sans-serif"
-     font-size="15" fill="#333333">
+  <!-- Email body: 17px, 29px line height, lines run the full 600px width -->
+  <g font-family="Arial, sans-serif" font-size="17" fill="#333333">
 
     <!-- Greeting -->
-    <text x="100" y="305" text-anchor="start">
-      Dear Tainted, sharp, and deadly Sabitha,
-    </text>
+    <text x="100" y="294">Dear Tainted, sharp, and deadly Sabitha,</text>
 
     <!-- Paragraph 1 -->
-    <text x="100" y="350">
-      In response to the recent incident involving the unauthorized release
-    </text>
-    <text x="100" y="372">
-      of <tspan font-style="italic">Aphthamoeba cretacea</tspan>
-      <tspan> on Planet Tradat, and the subsequent administrative</tspan>
-    </text>
-    <text x="100" y="394">
-      vote against external intervention, you are hereby assigned to
-    </text>
-    <text x="100" y="416">
-      supervise Horrorphilic and exploratory Sabitha, effective immediately.
-    </text>
+    <text x="100" y="344">In response to the recent incident involving the unauthorized release of</text>
+    <text x="100" y="373"><tspan font-style="italic">Aphthitosmoeba cretacea</tspan> on Planet Tradat, and the subsequent administrative</text>
+    <text x="100" y="402">vote against external intervention, you are hereby assigned to supervise</text>
+    <text x="100" y="431">Horrorphilic and exploratory Sabitha, effective immediately.</text>
 
     <!-- Paragraph 2 -->
-    <text x="100" y="461">
-      Your responsibilities shall include overseeing her activities and
-    </text>
-    <text x="100" y="483">
-      collaborating with her to document the progression of
-      <tspan font-style="italic"> Aphthamoeba</tspan>
-    </text>
-    <text x="100" y="505">
-      <tspan font-style="italic">cretacea</tspan><tspan>, its effects on the planet's inhabitants, and the</tspan>
-    </text>
-    <text x="100" y="527">
-      resulting environmental and societal changes.
-    </text>
+    <text x="100" y="481">Your responsibilities shall include overseeing her activities and collaborating</text>
+    <text x="100" y="510">with her to document the progression of <tspan font-style="italic">Aphthitosmoeba cretacea</tspan>, its effects on</text>
+    <text x="100" y="539">the planet’s inhabitants, and the resulting environmental and societal changes.</text>
 
     <!-- Paragraph 3 -->
-    <text x="100" y="572">
-      Please be advised that Horrorphilic and exploratory Sabitha remains
-    </text>
-    <text x="100" y="594">
-      under administrative review pending a determination of appropriate
-    </text>
-    <text x="100" y="616">
-      disciplinary action. Until such a determination has been made, you
-    </text>
-    <text x="100" y="638">
-      are expected to ensure compliance with all applicable regulations
-    </text>
-    <text x="100" y="660">
-      and the terms of this assignment.
-    </text>
+    <text x="100" y="589">Please be advised that Horrorphilic and exploratory Sabitha remains under</text>
+    <text x="100" y="618">administrative review pending a determination of appropriate disciplinary</text>
+    <text x="100" y="647">action. Until such a determination has been made, you are expected to ensure</text>
+    <text x="100" y="676">compliance with all applicable regulations and the terms of this assignment.</text>
 
     <!-- Paragraph 4 -->
-    <text x="100" y="705">
-      This assignment shall remain in effect until either further notice or
-    </text>
-    <text x="100" y="727">
-      a formal decision regarding the pending disciplinary matter is issued
-    </text>
-    <text x="100" y="749">
-      by Library Alhazen Administration.
-    </text>
+    <text x="100" y="726">This assignment shall remain in effect until either further notice</text>
+    <text x="100" y="755">or a formal decision regarding the pending disciplinary matter is issued</text>
+    <text x="100" y="784">by Library Alhazen Administration.</text>
 
     <!-- Signature -->
-    <text x="100" y="795" text-anchor="start">
-      Respectfully,
-    </text>
-    <text x="100" y="817" text-anchor="start">
-      Rakish, gripping, and neonatal Sabitha
-    </text>
-    <text x="100" y="839" text-anchor="start">
-      Library Alhazen Administration
-    </text>
+    <text x="100" y="854">Respectfully,</text>
+    <text x="100" y="883">Rakish, gripping, and neonatal Sabitha</text>
+    <text x="100" y="912">Library Alhazen Administration</text>
 
   </g>
-</svg>

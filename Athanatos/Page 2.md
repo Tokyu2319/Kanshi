@@ -2,7 +2,7 @@
 share: true
 ---
 # 20·13·2032[^1]  
-08:32 — Surface position: 39° 24′ 28″ N, 87° 27′ 12″ W  
+08:32 — Surface position is 39° 24′ 28″ N, 87° 27′ 12″ W  
   
 Index case (IC) is exhibiting aggressive behaviour and repeatedly slamming his corpus[^2] against the reinforced door of his solitary cell. The noise draws the attention of the prison officers. An officer arrives at the scene.  
   
@@ -29,14 +29,14 @@ Officer 1: <Oh, Lord. Hey, get your non-lethal ready.>[^3]
   
 Officer 2: <Affirmative. I’ll let the others know.>  
   
-Both officers holster their OC sprays. Officer 2 takes out his handheld transceiver.  
+Both officers pull out their OC sprays. Officer 2 takes out his handheld transceiver.  
   
 08:36  
 The door bursts open, and IC rapidly approaches Officer 1. Officer 1 deploys his OC spray on IC. IC stumbles, collapses and begins salivating.[^4]  
   
 Both officers put on their gloves, and restrain IC with handcuffs. Officer 1 assesses IC’s responsiveness.  
   
-Officer 1: <He’s slobbering..>  
+Officer 1: <He’s slobbering.>  
   
 Officer 2: <Is that… madness? Where’d he even get it?>[^5]  
   
@@ -87,7 +87,7 @@ Medic 2: <Control, this is EMS. Inmate has knocked an officer unconscious. The s
   
 Prison control: <Copy. Additional units will be arriving at your location.>  
   
-Officer 2 pushes IC away and equips his baton. IC recovers from the push and closes the distance between them, knocking Officer 2 to the ground and making him lose hold of his baton. IC proceeds to mount Officer 2 and begins striking him. Officer 2 eventually loses consciousness.  
+Officer 2 pushes IC away and reaches for his baton. IC recovers from the push and closes the distance between them, knocking Officer 2 to the ground and making him lose hold of his baton. IC proceeds to mount Officer 2 and begins striking him. Officer 2 eventually loses consciousness.  
   
 Officer 1 and Officer 2 remain incapacitated at the scene.  
   

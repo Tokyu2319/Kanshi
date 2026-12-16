@@ -1,8 +1,8 @@
 ---
 share: true
 ---
-# Aphthitos c  
-Designated **Aphthitos c**, the planet is currently situated within its Cretaceous period, supporting a diverse biosphere comprising numerous species of flora, fauna, fungi, and microorganisms. However, the planet's animal populations exhibit widespread behavioural and physiological abnormalities affecting the majority of observed species.  
+# Aphitos c  
+Designated **Aphitos c**, the planet is currently situated within its Cretaceous period, supporting a diverse biosphere comprising numerous species of flora, fauna, fungi, and microorganisms. However, the planet's animal populations exhibit widespread behavioural and physiological abnormalities affecting the majority of observed species.  
   
 Affected specimens exhibit a distinct, externally visible marking located on the anterior thoracic region, generally corresponding to the chest. The marking appears anatomically consistent across different species and has been observed to manifest following the onset of the associated abnormalities. Its origin, composition, and biological significance suggest an anecho ability.  
   
@@ -19,4 +19,4 @@ Of particular significance, multiple specimens have demonstrated continued locom
 The ecological consequences of this phenomenon appear substantial. Affected organisms demonstrate altered predatory behaviour, diminished avoidance of injury, and anomalous survivability, potentially disrupting established food webs and species interactions throughout the biosphere. The long-term effects on population dynamics, reproductive behaviour, ecological stability, and the continued viability of unaffected species appear hopeless.  
   
 [^1]: Affected specimens belonging to Troodontidae, Dromaeosauridae, Ornithurae, Oviraptoridae, and Hadrosauridae, as well as Tyrannosauridae individuals aged between 29 and 34 years, have exhibited the slowest observed rates of decomposition.  
-[^2]: Affected specimens who commonly eat other animals have been observed consuming plant matter.
+[^2]: Affected carnivorous animals have been observed consuming plant matter.

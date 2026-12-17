@@ -1,8 +1,8 @@
 ---
 share: true
 ---
-# Aphitos c  
-Designated **Aphitos c**, the planet is currently situated within its Cretaceous period, supporting a diverse biosphere comprising numerous species of flora, fauna, fungi, and microorganisms. However, the planet's animal populations exhibit widespread behavioural and physiological abnormalities affecting the majority of observed species.  
+# Apthitos c  
+Designated **Apthitos c**, the planet is currently situated within its Cretaceous-equivalent period, supporting a diverse biosphere comprising numerous species of flora, fauna, fungi, and microorganisms. However, the planet's animal populations exhibit widespread behavioural and physiological abnormalities affecting the majority of observed species.  
   
 Affected specimens exhibit a distinct, externally visible marking located on the anterior thoracic region, generally corresponding to the chest. The marking appears anatomically consistent across different species and has been observed to manifest following the onset of the associated abnormalities. Its origin, composition, and biological significance suggest an anecho ability.  
   

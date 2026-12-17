@@ -38,7 +38,7 @@ Both officers put on their gloves, and restrain IC with handcuffs. Officer 1 ass
   
 Officer 1: <He’s slobbering.>  
   
-Officer 2: <Is that… madness? Where’d he even get it?>[^5]  
+Officer 2: <Is that… rage? Where’d he even get it?>[^5]  
   
 ---  
   
@@ -50,7 +50,7 @@ Officer 1: <I don’t know… Call the medics here. His pulse feels faint.>
   
 Officer 2 turns on his transceiver and relays the following message to prison control.  
   
-Officer 2: <Control, this is Shoe-4. Medical assistance is required in Cell-12. Inmate possibly contracted madness.>  
+Officer 2: <Control, this is Shoe-4. Medical assistance is required in Cell-12. Inmate possibly contracted rage.>  
   
 Prison control: <Copy. The medical team will be on their way.>  
   
@@ -154,5 +154,5 @@ From now on, affected specimens will be referred to as **zombies** irrespective 
 [^2]: The **corpus** is the physical body of a being.  
 [^3]: An **oleoresin capsicum spray** (**OC spray**), is a non-lethal weapon which irritates the eyes to cause them to close, bringing temporary blindness.  
 [^4]: IC is oblivious to pain; the irritant may have caused involuntary eye closure and swelling.  
-[^5]: The officer uses the term *aliasi* (/a.liˈa.si/;phonetic rendering), which is transcribed here as madness, its closest English equivalent. It refers to this world’s lyssavirus infection.  
+[^5]: The officer uses the term *rabia* ((/ˈɹɑː.bi.ə/;phonetic rendering), which is transcribed here as rage, its closest English equivalent. It refers to this world’s lyssavirus infection.  
 [^6]: Applying pressure to the neck using a knee, particularly when restraining someone in a face-up position, is strictly prohibited due to the risk of airway obstruction, vascular injury, and death. Officer 4’s attempt can be seen as an act of desperation.

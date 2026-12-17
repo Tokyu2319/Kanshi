@@ -2,7 +2,7 @@
 share: true
 ---
 > [!note]  
->  The information presented in this article is information gathered from Tradat’s online encyclopedia and broadcast news.  
+>  *The information presented in this article is information gathered from Tradat’s online encyclopedia and broadcast news.*  
   
 # Darsenia Penitentiary, Barychil (20·13·2032)  
 The **Darsenia Penitentiary, Barychil** (**DP Barychil**) is a high-security federal correctional facility for male inmates located in Barychil, Koser. The facility houses a special confinement unit for inmates sentenced to death, as well as the federal execution chamber.  

@@ -200,6 +200,4 @@ Ren: <…Also, those were not mangoes.>
   
 ---  
   
-At 18:09, Kell and Ren began playing blindfold chess.[^1] Their game concluded at 22:00, with Kell resigning after move no. 77. Afterward, Kell hugged Ren, and the two of them tried to sleep. Ren, however, could not accept the victory and insisted on continuing their game. Thus, the two resumed playing, eventually reaching move no. 95, when Kell was checkmated at 22:19.  
-  
-[^1]: **Blindfold chess** is a variation of chess where the players play a game without seeing or touching the physical pieces.
+At 18:09, Kell and Ren began playing blindfold chess. Their game concluded at 22:00, with Kell resigning after move no. 77. Afterward, Kell hugged Ren, and the two of them tried to sleep. Ren, however, could not accept the victory and insisted on continuing their game. Thus, the two resumed playing, eventually reaching move no. 95, when Kell was checkmated at 22:19.

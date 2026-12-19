@@ -147,7 +147,7 @@ Kell: <I don’t want to.>
   
 Josef: <Well, c’mere.>  
   
-Josef holds down on Kell’s shoulders, guiding her to kneel on both knees. Josef kneels on one knee.  
+Josef holds down on Kell’s shoulders, guiding her to kneel on both knees. Josef kneels on one knee while Kell is still holding Ren in her arms.  
   
 Josef: <You’re my greatest creations, the both of you. Don’t ever forget that.>  
   
@@ -168,5 +168,5 @@ Kell: <Okay, Papa…>
 Kell stands up and turns around. Kell begins walking away from the elevator, slowly picking up pace from a gentle gait to a sprint. She sprints so fast that her legs were able to propel herself upwards into the air. During those jumps, she would look back again at Josef who became smaller and smaller in Kell’s view until her visual contact with him is lost.  
   
 [^1]: Measurements are given using the metric system.  
-[^2]: A combination of these devices produces an encephalogram, a visualization of the electrical activity of a biological cerebrum. Cerebrum, in this context, does not refer to the anatomical structure.  
+[^2]: A combination of these devices produces an encephalogram, a visualization of the electrical activity of a biological cerebrum. Cerebrum, in this context, does not refer to the anatomical structure, it refers to the primary cognitive organ also known as the **brain**.  
 [^3]: **Armatures** are armana structures used for performing complicated thaumical tasks.

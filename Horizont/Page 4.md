@@ -4,7 +4,7 @@ share: true
 # 12·11·1126  
 05:30 — Surface position is 50° 17′ 39″ N, 3° 38′ 44″ W.  
   
-Nelu wakes up in the bed belonging to the brothel she stayed in the previous night. For clarification, Nelu did not have sexual intercourse with the worker. Nelu picks up her belongings and ties her hair into a bun. Nelu applies a substance (a combination of donkey milk and arrowroot starch) below her eyes, covering her anecho birthmark.[^1]  
+Nelu wakes up in the bed belonging to the brothel she stayed in the previous night. For clarification, Nelu did not have sexual intercourse with the worker. Nelu picks up her belongings and ties her hair into a bun. Nelu applies a substance (a combination of equine milk and arrowroot starch) below her eyes, covering her anecho birthmark.  
   
 05:32  
 Nelu finished applying the makeup. Eliza (the brothel worker’s alias) wakes up.  
@@ -30,12 +30,12 @@ Nelu: [Mouthing] <Victory…>(?)
 Nelu’s demeanor does not align with anger or restlessness. Nelu continues on by taking an unfrequented path outside the city. Nelu occasionally looks towards the sunrise while walking.  
   
 06:50  
-Nelu arrives at her ship which she anchored inside a hidden inlet. Nelu pushes her boat (the secondary craft carried aboard her ship) into the water. After the boat is afloat, Nelu climbs inside it and paddles towards her ship. Nelu climbs aboard the ship and hoists her boat aboard using the ship’s davits and block-and-tackle rigging[^2], then secures it on deck.  
+Nelu arrives at her ship which she anchored inside a hidden inlet. Nelu pushes her boat (the secondary craft carried aboard her ship) into the water. After the boat is afloat, Nelu climbs inside it and paddles towards her ship. Nelu climbs aboard the ship and hoists her boat aboard using the ship’s davits and block-and-tackle rigging[^1], then secures it on deck.  
   
 07:00  
 Nelu raises the sails and takes the helm afterward, she steers the ship out the inlet and into the sea. Nelu’s ship is heading west.  
   
-Nelu: <Self-correcting and gunpowder. Gunpowder I can get along the way, I’ll just lash the helm and trim the sails.>[^3]  
+Nelu: <Self-correcting and gunpowder. Gunpowder I can get along the way, I’ll just lash the helm and trim the sails.>[^2]  
   
 Otis Kretschmann initiated a pursuit on Nelu. Otis appears to have more scars on his corpus than the last time we saw him. Nelu is unaware of Otis’ presence, she continued in trimming the sails.  
   
@@ -65,13 +65,13 @@ Nelu goes back to the galley with her tea and prepares the equipment needed for 
   
 Nelu: <Hah. No way.>  
   
-Nelu picks up a cup from the galley and leaves to go back to the hold. On her way there, she filled her cup with water she acquired from the city and begins to steadily boil it using manokinesis.[^4] Nelu puts her tea inside the cup of hot water, she then stacks 3 crackers to hold them on one hand. Nelu goes up to the main deck.  
+Nelu picks up a cup from the galley and leaves to go back to the hold. On her way there, she fills her cup with water she acquired from the city and begins to steadily boil it using manokinesis.[^3] Nelu puts her tea inside the cup of hot water, she then stacks 3 crackers to hold them on one hand. Nelu goes up to the main deck.  
   
 12:27  
 Nelu sits down on the stairs leading up to the helm and eats her lunch. Nelu takes a considerably long time to chew the crackers and seems to have a hard time swallowing them. This behavior has occurred before when Nelu had to eat kale (and similar vegetables).  
   
 12:30  
-Nelu finishes her meal and goes back down to the galley. Nelu arrives at the galley and approaches the galley’s tub which contained the brush she used to clean the barrel from yesterday. Nelu places her cup inside the tub and opens her bag to grab her soap and knife. Nelu unwraps the soap and shaves a small amount of it into the cup. Nelu wraps the soap and places the knife and the soap inside her bag. Nelu pours a small amount of water from her canteen into the cup and begins washing the cup. Nelu rinses the soap off the cup and hangs the cup in the galley, then she lifts the tub to pour the dirty water into a drain. Nelu dries her hands by flicking them over the drain and patting them on her pants. Afterwards, Nelu heads to the powder magazine.[^5]  
+Nelu finishes her meal and goes back down to the galley. Nelu arrives at the galley and approaches the galley’s tub which contained the brush she used to clean the barrel from yesterday. Nelu places her cup inside the tub and opens her bag to grab her soap and knife. Nelu unwraps the soap and shaves a small amount of it into the cup. Nelu wraps the soap and places the knife and the soap inside her bag. Nelu pours a small amount of water from her canteen into the cup and begins washing the cup. Nelu rinses the soap off the cup and hangs the cup in the galley, then she lifts the tub to pour the dirty water into a drain. Nelu dries her hands by flicking them over the drain and patting them on her pants. Afterwards, Nelu heads to the powder magazine.[^4]  
   
 12:36  
 Nelu arrives at the magazine and inspects the barrels one by one.  
@@ -161,8 +161,7 @@ Nelu is visibly exhausted. Nelu goes to her bed, takes off her shoes, places her
 Nelu’s ship is now designated ‘The Battel’.  
 From 13:00 to 20:02, Nelu’s adjustments on the lantern may have involved the use of precognition.  
   
-[^1]: **Anecho birthmarks** confirm a being's status as an anecho, though Nelu's status remains unverified until she meets Charlotte. These birthmarks illuminate under specific conditions, but Nelu’s makeup makes it difficult to observe this phenomenon, preventing us from determining whether she is using her ability.  
-[^2]: **Davits** are pivoting arms mounted on a ship, used to raise and lower boats over its side. **Block-and-tackle rigging** is a system of ropes threaded through multiple pulleys, allowing a heavy load to be lifted with less force.  
-[^3]: Lashing the helm fixes the rudder at a set angle with rope. When the sails are trimmed so that their forces balance against it, the ship holds a steady course without a helmsman, as long as the wind does not change.  
-[^4]: Nelu was able to preserve the manon she created yesterday.  
-[^5]: The **powder magazine** is the dedicated compartment used to safely store gunpowder, cartridges, and ammunition.
+[^1]: **Davits** are pivoting arms mounted on a ship, used to raise and lower boats over its side. **Block-and-tackle rigging** is a system of ropes threaded through multiple pulleys, allowing a heavy load to be lifted with less force.  
+[^2]: Lashing the helm fixes the rudder at a set angle with rope. When the sails are trimmed so that their forces balance against it, the ship holds a steady course without a helmsman, as long as the wind does not change.  
+[^3]: Nelu was able to preserve the manon she created yesterday.  
+[^4]: The **powder magazine** is the dedicated compartment used to safely store gunpowder, cartridges, and ammunition.

@@ -38,7 +38,7 @@ Ratlion puts on the Disposable Orbital Entry Suit.
   
 Ratlion: <Y’know, I don’t like that nickname.>  
   
-Dirty gun: <Yeah? That’s the point, you brought the fucking zombie plague on Tradat.>  
+Dirty gun: <Yeah? That’s the point, you brought the fucking zombie plague on the planet.>  
   
 Ratlion: <Hey, they have it under control.>  
   

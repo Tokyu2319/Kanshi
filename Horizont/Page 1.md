@@ -1,7 +1,7 @@
 ---
 share: true
 ---
-# 11·11·1126  
+# 11·11·1126[^1]  
 11:11 — Surface position approximately 49° 31′ 09″ N, 2° 35′ 38″ E.  
   
 ---  
@@ -47,20 +47,20 @@ Nelu leaves the bed to dry. Nelu picks up a feather duster from the cabin to dus
   
 Nelu: <Navigation, manuals, medicine, maritime Laws, yada-yada…>  
   
-Nelu finds a book containing instructions for identifying and avoiding sodomites, as well as legal procedures governing the use of torture to extract confessions from them during trials.[^1] Nelu covers her mouth with her left hand while her other hand holds the book. Nelu closes the book and takes it outside to throw it into the sea. Nelu‘s face appears disgusted.  
+Nelu finds a book containing instructions for identifying and avoiding sodomites, as well as legal procedures governing the use of torture to extract confessions from them during trials.[^2] Nelu covers her mouth with her left hand while her other hand holds the book. Nelu closes the book and takes it outside to throw it into the sea. Nelu‘s face appears disgusted.  
   
 Nelu: <I feel dirty now…>  
   
 11:39  
-Nelu heads to the galley of the ship.[^2] Nelu arrives at the galley and picks up a brush from a tub and puts it in a bag. Nelu heads to the hold of the ship.[^3] Nelu arrives at the hold and inspects a barrel full of grog.[^4] Nelu proceeds to inspect more barrels full of grog until deciding to roll one up onto the main deck.  
+Nelu heads to the galley of the ship.[^3] Nelu arrives at the galley and picks up a brush from a tub and puts it in a bag. Nelu heads to the hold of the ship.[^4] Nelu arrives at the hold and inspects a barrel full of grog.[^5] Nelu proceeds to inspect more barrels full of grog until deciding to roll one up onto the main deck.  
   
 11:49  
 Nelu discards the contents of the barrel into the sea. Nelu opens her bag and grabs her soap, knife, and brush. Nelu shaves her soap into the empty barrel and after shaving a small amount of soap, she puts the soap inside her bag. Nelu pours water from her canteen into the barrel and begins cleaning the barrel. After cleaning the barrel for 8 minutes, Nelu pours water inside the barrel to rinse the soap off then discard its contents.  
   
 11:57  
-After making sure that the barrel is clean, Nelu puts her hand over the barrel and uses hylogenesis[^5] to fill the barrel with water. The temperature of the water inside the barrel shows 17ºC. Nelu used manokinesis[^6] to heat up the water inside the barrel to a desired temperature. After 15 minutes of agitating the water, the temperature of the water inside the barrel shows 38ºC. Nelu takes off her bag, her garments, her undergarments, and unties her hair. Nelu puts herself feet first into the warm water.  
+After making sure that the barrel is clean, Nelu puts her hand over the barrel and uses hylogenesis to fill the barrel with water. The temperature of the water inside the barrel shows 17ºC. Nelu used manokinesis to heat up the water inside the barrel to a desired temperature. After 15 minutes of agitating the water, the temperature of the water inside the barrel shows 38ºC. Nelu takes off her bag, her garments, her undergarments, and unties her hair. Nelu puts her feet first into the warm water.  
   
-Nelu: Haaa… <That’s nice. Haven’t used magic that much. It’s a lot of mana[^7], but it’s not like I’m gonna use magic all that often out here.>  
+Nelu: Haaa… <That’s nice. Haven’t used magic that much. It’s a lot, but it’s not like I’m gonna use it all that often out here.>  
   
 12:48  
 Nelu: Ah. <I forgot the towel. No one’s looking, right? I can— Who am I kidding? I just bathed in the open!>  
@@ -83,11 +83,17 @@ Nelu sees another ship anchored near the shore of the island.
   
 Nelu: <Better announce myself. Don’t wanna give any kind of misunderstanding.>  
   
-Nelu steps back from the helm as a lead ball was fired from the shore toward her. Nelu’s ship was 92 m from the shore. Nelu’s movement preceded the projectile’s arrival by approximately 0.8 seconds. No apparent auditory, visual, or physical stimulus was identified that would reasonably explain the movement.[^8]  
+Nelu steps back from the helm as a lead ball was fired from the shore toward her. Nelu’s ship was 92 m from the shore. Nelu’s movement precedes the projectile’s arrival by approximately 0.8 seconds.[^6]  
   
 Nelu: <Huh. Maybe they just— misfired?>  
   
-Nelu steps back again and another ball passes her.[^8]  
+---  
+  
+Rather than assuming hostility, Nelu is assuming that the individuals on the beach are negligent in gun safety. Nelu is aware of her ability.  
+  
+---  
+  
+Nelu steps back again and another ball passes her.[^6]  
   
 Nelu: <Okay, these folks don’t seem that friendly.>  
   
@@ -130,11 +136,9 @@ Nelu opens the small crab by first cracking it with the hilt of her saber and pr
 14:21  
 Nelu picks up her equipment and looks at the assailants’ ship. Their ship has finally fallen on itself due to the fire. Nelu climbs up the rope, raises her ship’s anchor, and set course to another destination.  
   
-[^1]: **Sodomite** is a person who engages in a romantic or sexual relationship with another person of the same sex; the term may also be applied to men who exhibit feminine behavior or women who exhibit masculine behavior.  
-[^2]: A **galley** is the dedicated kitchen area on a ship designed with a layout to safely prepare food while underway.  
-[^3]: A **ship's hold** (or **cargo hold**) is the storage compartment located inside a ship's hull used to carry and protect bulk or packaged goods.  
-[^4]: **Grog** is a maritime drink made by diluting rum with water.  
-[^5]: **Hylogenesis** is the conversion of mana into matter.  
-[^6]: **Manokinesis** is the manipulation of manon to exert force on objects. Nelu’s usage here is instinctive as she would not know the physics of heating water using mechanical force.  
-[^7]: **Mana** is the resource used for thaumical practices and a required resource to maintain the coherence between a being’s constituents.  
-[^8]: Possible precognitive event.
+[^1]: Dates follow the **Firisic calendar**. Dates are written in day-month-year format  
+[^2]: **Sodomite** is a person who engages in a romantic or sexual relationship with another person of the same sex; the term may also be applied to men who exhibit feminine behavior or women who exhibit masculine behavior.  
+[^3]: A **galley** is the dedicated kitchen area on a ship designed with a layout to safely prepare food while underway.  
+[^4]: A **ship's hold** (or **cargo hold**) is the storage compartment located inside a ship's hull used to carry and protect bulk or packaged goods.  
+[^5]: **Grog** is a maritime drink made by diluting rum with water. It is outdated as a standard naval ration.  
+[^6]: Possible precognitive event.

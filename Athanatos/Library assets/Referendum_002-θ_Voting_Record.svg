@@ -38,15 +38,16 @@
 
     <!-- Motion -->
     <text x="40" y="375" class="heading">Motion</text>
-    <text x="40" y="435" class="description">Authorization to contain <tspan font-style="italic">Aphthitosmoeba cretacea</tspan>, rectify the consequences of its unauthorized</text>
-    <text x="40" y="475" class="description">release, and formally introduce ourselves to the sapient inhabitants of planet Tradat.</text>
+    <text x="40" y="435" class="description">Authorization to contain <tspan font-style="italic">Aphthitosmoeba cretacea</tspan>,</text>
+    <text x="40" y="475" class="description">rectify the consequences of its unauthorized release,</text>
+    <text x="40" y="515" class="description">and formally introduce ourselves to the sapient inhabitants of planet Tradat.</text>
 
     <!-- Voter Participation -->
-    <text x="40" y="595" class="heading">Voter participation</text>
-    <text x="40" y="670" class="number">2,245</text>
-    <text x="40" y="715" class="muted">Internal population</text>
+    <text x="40" y="635" class="heading">Voter participation</text>
+    <text x="40" y="710" class="number">2,245</text>
+    <text x="40" y="755" class="muted">Internal population</text>
 
-    <line x1="40" y1="790" x2="1160" y2="790" class="line"/>
+    <line x1="40" y1="830" x2="1160" y2="830" class="line"/>
 
     <!-- Results -->
     <text x="40" y="885" class="heading">Results</text>

@@ -9,11 +9,11 @@ Nelu and the Mad Beers, her group of 11 men aged between 17 and 68, are walking 
 11:11  
 Nelu’s yellow birthmark begins illuminating.[^1]  
   
-Nelu: Doktor. \<Get everyone ready.>  
+Nelu: <Doktor, get everyone ready.>  
   
 Gregor: <What’s coming?>  
   
-Nelu: [Clearing throat] <Automobiles. They carry… Mmh—!>  
+Nelu: [Clearing throat] <Automobiles. They carry…> Mmh—!  
   
 Nelu has a sore throat, she’s had trouble relaying information to the Mad Beers because of it.  
   
@@ -49,13 +49,13 @@ The soldier approaches Nelu with his rifle pointed down.
   
 Soldier: <Excuse me, sir! This road is being used to transport military supplies and personnel. It's dangerous to remain here. Please use an alternative route.>  
   
-Nelu: <Did they castrate you?>  
+Nelu: [Clearing throat] <Fever.>  
   
 The soldier is taken aback.  
   
 Soldier: <Excuse me?>  
   
-Nelu: <Hmm… that was the wrong question. Did they torture you?>  
+Nelu: <Hmm… Did they give you tuberculosis?>  
   
 Soldier: <Yes, but you need to get out of the road. This is a dangerous zone.>  
   
@@ -82,9 +82,9 @@ Fitz: <Is that what you call them? Yes, I have seen them recover, from an accide
   
 Gregor decapitates the soldier who was shot by Nelu, Nicholas decapitates a soldier, Matt decapitates the final soldier.  
   
-Gregor: <You’d be surprised how resilient the human body is. My professor took me to a showing on how the head of a dog can still survive despite being separate from its body.>  
+Gregor: <You’d be surprised how resilient the human body is. My professor took me to a showing on how the head of a dog can still survive despite being separate from its body.>[^2]  
   
-Fann: Doktor… <no…>  
+Fann: <Doktor… no…>  
   
 Gregor: <They were able to keep it alive by continually pumping oxygen rich blood through its chopped stub!>  
   
@@ -129,7 +129,7 @@ Tom: <Sure. Nelu says block the road with the automobiles!>
 The other Mad Beers responded in the same fashion.  
   
 11:31  
-The soldier that was decapitated by Nelu ceased all cerebrum activity. Oskar and Frank found fine wine.  
+The soldier that was decapitated by Nelu ceased all cerebrum activity. Oskar and Frank found a bottle of wine of the Bery Vine brand.  
   
 Oskar: <Oi oi oi, looks like they’re preparing a party. Nelu would like this for sure.>  
   
@@ -181,4 +181,5 @@ The Mad Beers arrive near the military depot, outside the viewing range of the g
 12:33  
 The Mad Beers prepare a camp.  
   
-[^1]: Precognitive event.
+[^1]: Precognitive event.  
+[^2]: Gregor is referring to **Brujinenko’s experiment on resuscitation** of clinically dead organisms in the year 1120.  

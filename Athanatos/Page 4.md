@@ -54,7 +54,7 @@ Dirty gun: \<Never mind. Open the airlock for us.>
   
 I open the internal door of the airlock, Dirty gun and Ratlion are inside the airlock. I close the internal door of the airlock. Both gesture a thumbs-up to me. I open the external door of the airlock, Dirty gun violently kicks Ratlion out of the Observatory before jumping out herself. I close the external door of the airlock after the both of them left.  
   
-Both are descending into Tradat, adopting a feet-first diving position.  
+Both are descending rapidly, adopting a feet-first diving position.  
   
 ---  
   
@@ -63,7 +63,7 @@ Opening a monitor to observe from Dirty gun‘s eye augmentation.
 ---  
   
 15:46  
-Both descend into Tradat’s troposphere.  
+Both enter the planet’s troposphere.  
   
 15:47    
 Dirty gun safely enters the water.  

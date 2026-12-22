@@ -65,13 +65,21 @@ Nelu goes back to the galley with her tea and prepares the equipment needed for 
   
 Nelu: <Hah. No way.>  
   
-Nelu picks up a cup from the galley and leaves to go back to the hold. On her way there, she fills her cup with water she acquired from the city and begins to steadily boil it using manokinesis.[^3] Nelu puts her tea inside the cup of hot water, she then stacks 3 crackers to hold them on one hand. Nelu goes up to the main deck.  
+Nelu picks up a cup from the galley and leaves to go back to the hold. On her way there, she fills her cup with water she acquired from the city and begins to steadily boil it using manokinesis.  
+  
+---  
+  
+No manogenesis was observed today, we can infer that Nelu preserved her manon from yesterday’s manogenesis.  
+  
+---  
+  
+Nelu puts her tea inside the cup of hot water, she then stacks 3 crackers to hold them on one hand. Nelu goes up to the main deck.  
   
 12:27  
 Nelu sits down on the stairs leading up to the helm and eats her lunch. Nelu takes a considerably long time to chew the crackers and seems to have a hard time swallowing them. This behavior has occurred before when Nelu had to eat kale (and similar vegetables).  
   
 12:30  
-Nelu finishes her meal and goes back down to the galley. Nelu arrives at the galley and approaches the galley’s tub which contained the brush she used to clean the barrel from yesterday. Nelu places her cup inside the tub and opens her bag to grab her soap and knife. Nelu unwraps the soap and shaves a small amount of it into the cup. Nelu wraps the soap and places the knife and the soap inside her bag. Nelu pours a small amount of water from her canteen into the cup and begins washing the cup. Nelu rinses the soap off the cup and hangs the cup in the galley, then she lifts the tub to pour the dirty water into a drain. Nelu dries her hands by flicking them over the drain and patting them on her pants. Afterwards, Nelu heads to the powder magazine.[^4]  
+Nelu finishes her meal and goes back down to the galley. Nelu arrives at the galley and approaches the galley’s tub which contained the brush she used to clean the barrel from yesterday. Nelu places her cup inside the tub and opens her bag to grab her soap and knife. Nelu unwraps the soap and shaves a small amount of it into the cup. Nelu wraps the soap and places the knife and the soap inside her bag. Nelu pours a small amount of water from her canteen into the cup and begins washing the cup. Nelu rinses the soap off the cup and hangs the cup in the galley, then she lifts the tub to pour the dirty water into a drain. Nelu dries her hands by flicking them over the drain and patting them on her pants. Afterwards, Nelu heads to the powder magazine.[^3]  
   
 12:36  
 Nelu arrives at the magazine and inspects the barrels one by one.  
@@ -163,5 +171,4 @@ From 13:00 to 20:02, Nelu’s adjustments on the lantern may have involved the u
   
 [^1]: **Davits** are pivoting arms mounted on a ship, used to raise and lower boats over its side. **Block-and-tackle rigging** is a system of ropes threaded through multiple pulleys, allowing a heavy load to be lifted with less force.  
 [^2]: Lashing the helm fixes the rudder at a set angle with rope. When the sails are trimmed so that their forces balance against it, the ship holds a steady course without a helmsman, as long as the wind does not change.  
-[^3]: Nelu was able to preserve the manon she created yesterday.  
-[^4]: The **powder magazine** is the dedicated compartment used to safely store gunpowder, cartridges, and ammunition.
+[^3]: The **powder magazine** is the dedicated compartment used to safely store gunpowder, cartridges, and ammunition.

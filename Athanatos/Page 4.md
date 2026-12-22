@@ -58,7 +58,7 @@ Both are descending rapidly, adopting a feet-first diving position.
   
 ---  
   
-Opening a monitor to observe from Dirty gun‘s eye augmentation.  
+Opening a monitor to observe from Dirty gun‘s sensory augmentations.  
   
 ---  
   
@@ -139,7 +139,7 @@ Ratlion goes ahead and searches the building’s exterior for drone entry.
   
 ---  
   
-Opening a second monitor to observe from Ratlion‘s eye augmentation.  
+Opening a second monitor to observe from Ratlion‘s sensory augmentations.  
   
 ---  
   
@@ -148,19 +148,19 @@ Nothing of note can be seen from Ratlion’s point-of-view. Police Unit-D has on
   
 ---  
   
-I message them of Police Unit-D’s drone investigation.  
+I message them about Police Unit-D’s drone investigation.  
   
 ---  
   
 04:51  
-The drone flies towards the penitentiary, Ratlion follows the drone. Dirty gun heads to Police Unit-D’s location without disturbing anyone on her way there. in order to observe from the drone operator’s point-of-view.  
+The drone flies towards the penitentiary, Ratlion follows the drone.Dirty gun heads towards Police Unit-D's location without disturbing anyone, intending to observe from the drone operator's point of view.  
   
 04:52  
 The drone arrives at the eastern part of the penitentiary.  
   
-Ratlion: <That’s cool they marked the entry with yellow paint shots!>  
+Ratlion: <That’s cool they marked the entry with yellow paint!>  
   
-The entry is Ratlion is referring to is a broken window that’s built high on the wall.  
+The entry Ratlion is referring to is a broken window that’s positioned high on the wall. It appears to be marked using a non-lethal marking payload prior to the investigation.  
   
 The drone heads inside the building.  
   
@@ -195,7 +195,21 @@ Ratlion: <What? No!>
   
 Dirty gun: \<Thank goodness.>  
   
-The drone moves on from the congregation and heads further into the prison, Ratlion continues to follow the drone.  
+The drone moves on from the congregation and heads into the kitchen, the doors to the kitchen are missing. Ratlion continues to follow the drone.  
+  
+04:54  
+The drone illuminates the kitchen, the food are where it should be.  
+  
+Ratlion goes ahead of the drone to investigate the kitchen’s storage. The storage is full of ingredients and canned food.  
+  
+Ratlion: <I checked storage. Looks like they’re not hungry yet.>  
+  
+Dirty gun: <Noted.  
+  
+The drone exits the kitchen and heads further into the penitentiary.  
+  
+04:54  
+Ratlion and the drone enter an area that appears to be a corridor. The corridor only has 6 zombies present, among them are 4 that are sitting down with their backs against the corridor’s walls.  
   
 Ratlion: <What does Jason look like?>  
   
@@ -203,17 +217,14 @@ Dirty gun: <Besides the red marking, he has a black tattoo on his neck, it’s s
   
 Ratlion: <That’s easy to know.>  
   
-04:54  
-Ratlion and the drone enter an area that appears to be a corridor. The corridor only has 6 zombies present, among them are 4 that are sitting down with their backs against the corridor’s walls.  
+Dirty gun: <I should mention this, do the zombies have any open wounds?>  
   
-Dirty gun: <I should mention this, have you seen any zombies with any open wounds?>  
+Ratlion: <Weirdly no, the canteen didn’t have any. Why ask?>  
   
-Ratlion: <Weirdly no. Why ask?>  
+Dirty gun clicks her tongue before sending the following message.  
   
-Dirty gun: <Fuck. No it’s okay, we just have to find Jason.>  
+Dirty gun: <No, it’s okay. We just have to find Jason.>  
   
-Ratlion: \<Osteophagy was prominent in Aphthitos c, so I gotta hurry, no?>  
+Ratlion: \<Do I need to hurry?>  
   
-Dirty gun: <Now you understand the gravity of the situation?>  
-  
-Ratlion is typing in the group chat, but sends no message. I send 2 thumbs-up pictograms in the group chat with the intention to encourage both of my sisters.
+Dirty gun: <Yeah, get on with it.>

@@ -58,7 +58,7 @@ Nelu heads to the galley of the ship.[^3] Nelu arrives at the galley and picks u
 Nelu discards the contents of the barrel into the sea. Nelu opens her bag and grabs her soap, knife, and brush. Nelu shaves her soap into the empty barrel and after shaving a small amount of soap, she puts the soap inside her bag. Nelu pours water from her canteen into the barrel and begins cleaning the barrel. After cleaning the barrel for 8 minutes, Nelu pours water inside the barrel to rinse the soap off then discard its contents.  
   
 11:57  
-After making sure that the barrel is clean, Nelu puts her hand over the barrel and uses hylogenesis to fill the barrel with water. The temperature of the water inside the barrel shows 17ºC. Nelu used manokinesis to heat up the water inside the barrel to a desired temperature. After 15 minutes of agitating the water, the temperature of the water inside the barrel shows 38ºC. Nelu takes off her bag, her garments, her undergarments, and unties her hair. Nelu puts her feet first into the warm water.  
+After making sure that the barrel is clean, Nelu puts her hand over the barrel and uses hylogenesis to fill the barrel with water. The temperature of the water inside the barrel shows 17ºC. Nelu generates manon and uses it to heat up the water inside the barrel to a desired temperature. After 15 minutes of agitating the water, the temperature of the water inside the barrel shows 38ºC. Nelu takes off her bag, her garments, her undergarments, and unties her hair. Nelu puts her feet first into the warm water.  
   
 Nelu: Haaa… <That’s nice. Haven’t used magic that much. It’s a lot, but it’s not like I’m gonna use it all that often out here.>  
   

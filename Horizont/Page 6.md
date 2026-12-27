@@ -22,8 +22,7 @@ Kell: <We’ll wash it later, ‘kay?>
   
 Ren gives an affirmative murmur.  
   
-10:30  
-Kell and Ren left the abandoned farmhouse and headed further south.  
+10:30 — Kell and Ren left the abandoned farmhouse and headed further south.  
   
 Ren: <You’d think we’d find people by now. I’m seeing no one.>  
   
@@ -53,8 +52,7 @@ Ren: <Why wouldn’t I be? Everything we’ve found so far fits you.>
   
 Kell: <Oh don’t be like that. I’m sure we’ll find something that fits.>  
   
-11:38  
-Kell spotted a military vehicle.  
+11:38 — Kell spotted a military vehicle.  
   
 Kell: <Hey, look!>  
   
@@ -64,8 +62,7 @@ Ren: <Take us there. I’m tired of walking.>
   
 Kell: <Okay.>  
   
-11:44  
-Ren, perched on Kell’s shoulders, arrived at the military vehicle. The vehicle is a tank formerly operated by Dogelia’s armed forces. Kell and Ren stood in front of the vehicle for 3 seconds.  
+11:44 — Ren, perched on Kell’s shoulders, arrived at the military vehicle. The vehicle is a tank formerly operated by Dogelia’s armed forces. Kell and Ren stood in front of the vehicle for 3 seconds.  
   
 Kell: <What is this?>  
   
@@ -119,8 +116,7 @@ Kell struggles to crawl to where Ren is sitting.
   
 Kell: Heh? [Deep breath] \<I wanna see it move.>  
   
-11:49  
-Ren examines the driver’s seat. Ren flips a switch, turns on the ignition, gives the throttle a light pump, and holds a button. Ren successfully starts the tank’s engine.  
+11:49 — Ren examines the driver’s seat. Ren flips a switch, turns on the ignition, gives the throttle a light pump, and holds a button. Ren successfully starts the tank’s engine.  
   
 Both: Woah!  
   
@@ -156,8 +152,7 @@ From 15:57 to 17:01, Ren shuts down the tank’s engine and Kell goes outside th
   
 ---  
   
-18:00  
-The tank runs out of fuel and stops. With the engine silent, the continuous sound of stridulation is heard.  
+18:00 — The tank runs out of fuel and stops. With the engine silent, the continuous sound of stridulation is heard.  
   
 Kell: \<It stopped.>  
   
@@ -193,8 +188,7 @@ Kell: <I’m saying—>
   
 Kell lets out a giggle. Ren bursts into laughter.  
   
-18:07  
-Kell and Ren recovers from the moment of joy.  
+18:07 — Kell and Ren recovers from the moment.  
   
 Ren: <…Also, those were not mangoes.>  
   

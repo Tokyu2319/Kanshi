@@ -62,14 +62,11 @@ Opening a monitor to observe from Dirty gun‘s sensory augmentations.
   
 ---  
   
-15:46  
-Both enter the planet’s troposphere.  
+15:46 — Both enter the planet’s troposphere.  
   
-15:47    
-Dirty gun safely enters the water.  
+15:47 — Dirty gun safely enters the water.  
   
-15:47  
-Ratlion safely enters the water 6 seconds late after Dirty gun.  
+15:47 — Ratlion safely enters the water 6 seconds late after Dirty gun.  
   
 Both did not disrupt the local wildlife.  
   
@@ -102,8 +99,7 @@ Dirty gun: <Understood. Ratlion, get a move on!>
 Dirty gun grabs Ratlion by her left ankle and throws her towards the designated location. Ratlion can be heard screaming. Dirty gun follows Ratlion, flying at 119 kilometers per hour and keeping an approximate distance of 15 meters above the surface.  
   
   
-15:48  
-Ratlion is flying at 78 kilometers per hour and keeping an approximate distance of 98 meters above the surface.  
+15:48 — Ratlion is flying at 78 kilometers per hour and keeping an approximate distance of 98 meters above the surface.  
   
 Dirty gun: <Keep a low altitude, idiot>  
   
@@ -120,8 +116,7 @@ Dirty gun: <Yeah, looks like it.>
   
 Multiple police units belonging to Barychil and Metorapolis police departments can be seen surrounding the penitentiary. There are also paramedics and firefighters located south of the penitentiary. One police unit, designated Police Unit-D, is preparing an internal investigation via drone surveillance.  
   
-04:50  
-Dirty gun and Ratlion activate their cloaking systems, then they land near the penitentiary.  
+04:50 — Dirty gun and Ratlion activate their cloaking systems, then they land near the penitentiary.  
   
 Dirty gun: <They’re preparing a drone. I want you to see if there’s an entry they can safely get in.>  
   
@@ -143,8 +138,7 @@ Opening a second monitor to observe from Ratlion‘s sensory augmentations.
   
 ---  
   
-04:50  
-Nothing of note can be seen from Ratlion’s point-of-view. Police Unit-D has one drone ready and is about to take off.  
+04:51 — Nothing of note can be seen from Ratlion’s point-of-view. Police Unit-D has one drone ready and is about to take off.  
   
 ---  
   
@@ -152,11 +146,9 @@ I message them about Police Unit-D’s drone investigation.
   
 ---  
   
-04:51  
-The drone flies towards the penitentiary, Ratlion follows the drone.Dirty gun heads towards Police Unit-D's location without disturbing anyone, intending to observe from the drone operator's point of view.  
+04:52 — The drone flies towards the penitentiary, Ratlion follows the drone.Dirty gun heads towards Police Unit-D's location without disturbing anyone, intending to observe from the drone operator's point of view.  
   
-04:52  
-The drone arrives at the eastern part of the penitentiary.  
+04:53 — The drone arrives at the eastern part of the penitentiary.  
   
 Ratlion: <That’s cool they marked the entry with yellow paint!>  
   
@@ -168,8 +160,7 @@ Dirty gun: \<Yeah, yeah, get on with it.>
   
 Ratlion: <Wish me luck!>  
   
-04:53  
-The drone illuminates the area with its built-in flashlight. The area appears to be a dining facility with multiple zombies present. Most of the zombies are congregated at the barred windows, reaching out their arms to the police officers. No corpses can be seen in the area.  
+04:54 — The drone illuminates the area with its built-in flashlight. The area appears to be a dining facility with multiple zombies present. Most of the zombies are congregated at the barred windows, reaching out their arms to the police officers. No corpses can be seen in the area.  
   
 Ratlion: \<It stinks in here.>  
   
@@ -197,8 +188,7 @@ Dirty gun: \<Thank goodness.>
   
 The drone moves on from the congregation and heads into the kitchen, the doors to the kitchen are missing. Ratlion continues to follow the drone.  
   
-04:54  
-The drone illuminates the kitchen, the food are where it should be.  
+04:55 — The drone illuminates the kitchen, the food are where it should be.  
   
 Ratlion goes ahead of the drone to investigate the kitchen’s storage. The storage is full of ingredients and canned food.  
   
@@ -208,7 +198,6 @@ Dirty gun: <Noted.
   
 The drone exits the kitchen and heads further into the penitentiary.  
   
-04:54  
 Ratlion and the drone enter an area that appears to be a corridor. The corridor only has 6 zombies present, among them are 4 that are sitting down with their backs against the corridor’s walls.  
   
 Ratlion: <What does Jason look like?>  
@@ -219,12 +208,6 @@ Ratlion: <That’s easy to know.>
   
 Dirty gun: <I should mention this, do the zombies have any open wounds?>  
   
-Ratlion: <Weirdly no, the canteen didn’t have any. Why ask?>  
+Ratlion: <Is that a real question? Yeah, they do.>  
   
-Dirty gun clicks her tongue before sending the following message.  
-  
-Dirty gun: <No, it’s okay. We just have to find Jason.>  
-  
-Ratlion: \<Do I need to hurry?>  
-  
-Dirty gun: <Yeah, get on with it.>
+Dirty gun: <Alright. We just have to find Jason, now.>

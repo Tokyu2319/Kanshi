@@ -10,7 +10,7 @@ To recapitulate, Nelu had successfully stolen a merchant ship and is now explori
   
 ---  
   
-Nelu seems confident that the ship is empty. After checking the ship for 10 minutes, Nelu confirms that the ship is empty.  
+After checking the ship for 10 minutes, Nelu confirms that the ship is empty.  
   
 Nelu: Hyoo! \<That just leaves the cabin.>  
   
@@ -20,7 +20,7 @@ Nelu: <Looks like I’ll have to use a bit of force on this one>
   
 Nelu fires her pistol on the lock, successfully opening the door. Nelu finds difficulty in opening the door as it rubs against the floorboards. Nelu rams the door open. Nelu is able to output the necessary force to open the door. Nelu is out of breath and visibly panting.  
   
-Nelu: Hah… <Hellooo! Anyone in heeere?>  
+Nelu: Hah… <Hello! Anyone in here?>  
   
 There is nobody in the room. The room contains a wardrobe, a wine rack, bookshelves, a bed built by the hull of the ship, a drawer underneath the bed, a chair and a table. Nelu inspects the bed.  
   
@@ -42,8 +42,7 @@ Nelu seems to drop the idea for now and focuses on settling in the ship. Nelu pr
   
 Nelu: Ei, ei, ei!  
   
-11:34  
-Nelu leaves the bed to dry. Nelu picks up a feather duster from the cabin to dust off said room. Nelu started with the bookshelves.  
+11:34 — Nelu leaves the bed to dry. Nelu picks up a feather duster from the cabin to dust off said room. Nelu started with the bookshelves.  
   
 Nelu: <Navigation, manuals, medicine, maritime Laws, yada-yada…>  
   
@@ -51,31 +50,25 @@ Nelu finds a book containing instructions for identifying and avoiding sodomites
   
 Nelu: <I feel dirty now…>  
   
-11:39  
-Nelu heads to the galley of the ship.[^3] Nelu arrives at the galley and picks up a brush from a tub and puts it in a bag. Nelu heads to the hold of the ship.[^4] Nelu arrives at the hold and inspects a barrel full of grog.[^5] Nelu proceeds to inspect more barrels full of grog until deciding to roll one up onto the main deck.  
+11:39 — Nelu heads to the galley of the ship.[^3] Nelu arrives at the galley and picks up a brush from a tub and puts it in a bag. Nelu heads to the hold of the ship.[^4] Nelu arrives at the hold and inspects a barrel full of grog.[^5] Nelu proceeds to inspect more barrels full of grog until deciding to roll one up onto the main deck.  
   
-11:49  
-Nelu discards the contents of the barrel into the sea. Nelu opens her bag and grabs her soap, knife, and brush. Nelu shaves her soap into the empty barrel and after shaving a small amount of soap, she puts the soap inside her bag. Nelu pours water from her canteen into the barrel and begins cleaning the barrel. After cleaning the barrel for 8 minutes, Nelu pours water inside the barrel to rinse the soap off then discard its contents.  
+11:49 — Nelu discards the contents of the barrel into the sea. Nelu opens her bag and grabs her soap, knife, and brush. Nelu shaves her soap into the empty barrel and after shaving a small amount of soap, she puts the soap inside her bag. Nelu pours water from her canteen into the barrel and begins cleaning the barrel. After cleaning the barrel for 8 minutes, Nelu pours water inside the barrel to rinse the soap off then discard its contents.  
   
-11:57  
-After making sure that the barrel is clean, Nelu puts her hand over the barrel and uses hylogenesis to fill the barrel with water. The temperature of the water inside the barrel shows 17ºC. Nelu generates manon and uses it to heat up the water inside the barrel to a desired temperature. After 15 minutes of agitating the water, the temperature of the water inside the barrel shows 38ºC. Nelu takes off her bag, her garments, her undergarments, and unties her hair. Nelu puts her feet first into the warm water.  
+11:57 — After making sure that the barrel is clean, Nelu puts her hand over the barrel and uses hylogenesis to fill the barrel with water. The temperature of the water inside the barrel shows 17ºC. Nelu generates manon and uses it to heat up the water inside the barrel to a desired temperature. After 15 minutes of agitating the water, the temperature of the water inside the barrel shows 38ºC. Nelu takes off her bag, her garments, her undergarments, and unties her hair. Nelu puts her feet first into the warm water.  
   
 Nelu: Haaa… <That’s nice. Haven’t used magic that much. It’s a lot, but it’s not like I’m gonna use it all that often out here.>  
   
-12:48  
-Nelu: Ah. <I forgot the towel. No one’s looking, right? I can— Who am I kidding? I just bathed in the open!>  
+12:4 — Nelu: Ah. <I forgot the towel. No one’s looking, right? I can— Who am I kidding? I just bathed in the open!>  
   
 Nelu lifts herself off the barrel and heads towards the cabin. Inside she finds a towel and is able to dry herself. After drying herself for 3 minutes, Nelu puts her hair in a towel wrap to dry it out. Nelu goes back to the barrel. Nelu shaves her soap and begins washing her clothes for 7 minutes.  
   
-12:58  
-Nelu finishes washing her clothes and leaves them to dry in the sun. Nelu goes back to the cabin again and searches for something.  
+12:58 — Nelu finishes washing her clothes and leaves them to dry in the sun. Nelu goes back to the cabin again and searches for something.  
   
 Nelu: <This is stupid. I’ve found more maps than towels. This is actually stupid. Well, if it makes me feel better I know where to stop for food. This vacant island will do, I’m hungry for some crabs>  
   
 Nelu heads to the helm of the ship. This is Nelu’s second time trying to operate a ship after the heist she did in order to escape this ship’s owners and the law enforcers. Despite Nelu’s lack of experience, she quickly learned to steer her ship towards her desired location.  
   
-13:06  
-Nelu arrived at her destination.  
+13:06 — Nelu arrives at her destination.  
   
 Nelu: \<Looks like company.>  
   
@@ -83,7 +76,7 @@ Nelu sees another ship anchored near the shore of the island.
   
 Nelu: <Better announce myself. Don’t wanna give any kind of misunderstanding.>  
   
-Nelu steps back from the helm as a lead ball was fired from the shore toward her. Nelu’s ship was 92 m from the shore. Nelu’s movement precedes the projectile’s arrival by approximately 0.8 seconds.[^6]  
+Nelu steps back from the helm as a lead ball was fired from the shore toward her. Nelu’s ship was 92 m from the shore.[^6]  
   
 Nelu: <Huh. Maybe they just— misfired?>  
   
@@ -107,21 +100,17 @@ Nelu: <The rest of them probably don’t have guns. I’ll just use my saber to 
   
 Nelu takes off her puttees, her shoes, her socks, and rolls her pants up. Nelu anchors her ship near the shore and goes down to the shallows by rope. Nelu proceeds to search the seven bodies. All of which have muskets on their person. One had whiskey which Nelu took for herself.  
   
-13:11  
-7 assailants are confirmed deceased.  
+13:11 — 7 assailants are confirmed deceased.  
   
 Nelu: <It’s just me and how many is in that ship and how many is in this island. I’m gonna take care of their ship first.>  
   
 Their ship was docked further into the shallows and they had left their board open. Nelu searches the assailants’ ship.  
   
-13:17  
-Nelu confirms that there’s no one on the ship. Nelu heads to the hold of the ship and grabs a matchbox from her bag. Nelu lights a match and ignites a fire in the hold. Nelu leaves their ship then heads to a rocky shore to hunt crabs.  
+13:17 — Nelu confirms that there’s no one on the ship. Nelu heads to the hold of the ship and grabs a matchbox from her bag. Nelu lights a match and ignites a fire in the hold. Nelu leaves their ship then heads to a rocky shore to hunt crabs.  
   
-13:28  
-11 minutes have passed and Nelu has gained 2 crabs of average size and 1 small in size. In that period, there were no signs of the assailants returning and the fire Nelu started had fully engulfed their ship. Nelu makes a campfire on the beach in order to cook the crabs inside a pot of water she grabbed from her ship prior. She tosses in chopped vegetables, the only food she had on the ship, into the pot and adds a fair amount of salt and spices she grabbed from her bag.  
+13:28 — 11 minutes have passed and Nelu has gained 2 crabs of average size and 1 small in size. In that period, there were no signs of the assailants returning and the fire Nelu started had fully engulfed their ship. Nelu makes a campfire on the beach in order to cook the crabs inside a pot of water she grabbed from her ship prior. She tosses in chopped vegetables, the only food she had on the ship, into the pot and adds a fair amount of salt and spices she grabbed from her bag.  
   
-14:03  
-Nelu: <Even when I don’t have the necessary ingredients, I still have it in me.>  
+14:03 — Nelu: <Even when I don’t have the necessary ingredients, I still have it in me.>  
   
 Nelu extinguished the fire and placed the pot on a rock.  
   
@@ -133,8 +122,7 @@ Nelu: Hah… <Finally!>
   
 Nelu opens the small crab by first cracking it with the hilt of her saber and prying it with her spoon. Nelu finished her meal in a series of cracking and prying.  
   
-14:21  
-Nelu picks up her equipment and looks at the assailants’ ship. Their ship has finally fallen on itself due to the fire. Nelu climbs up the rope, raises her ship’s anchor, and set course to another destination.  
+14:21 — Nelu picks up her equipment and looks at the assailants’ ship. Their ship has finally fallen on itself due to the fire. Nelu climbs up the rope, raises her ship’s anchor, and set course to another destination.  
   
 [^1]: Dates follow the **Firisic calendar**. Dates are written in day-month-year format  
 [^2]: **Sodomite** is a person who engages in a romantic or sexual relationship with another person of the same sex; the term may also be applied to men who exhibit feminine behavior or women who exhibit masculine behavior.  

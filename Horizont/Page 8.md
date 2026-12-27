@@ -6,7 +6,6 @@ share: true
   
 Nelu and the Mad Beers, her group of 11 men aged between 17 and 68, are walking alongside a road leading to one of Dogelia’s military depots.  
   
-11:11  
 Nelu’s yellow birthmark begins illuminating.[^1]  
   
 Nelu: <Doktor, get everyone ready.>  
@@ -21,11 +20,9 @@ Gregor: <Settle down. I’ll tell everyone.>
   
 Gregor informs the rest of the Mad Beers and gets them to position.  
   
-11:15  
-6 of the Mad Beers are positioned on side of the road and 5 are positioned on the other side. Nelu is standing on the road 13 metres away from the Mad Beers position, she’s facing against the incoming supply trucks of Dogelia’s army and has her pistol hidden. The trucks are traveling at 51 kilometres per hour.  
+11:15 — 6 of the Mad Beers are positioned on side of the road and 5 are positioned on the other side. Nelu is standing on the road 13 metres away from the Mad Beers position, she’s facing against the incoming supply trucks of Dogelia’s army and has her pistol hidden. The trucks are traveling at 51 kilometres per hour.  
   
-11:20  
-The front driver stops and the subsequent drivers follow, they are between the Mad Beers. The front driver, a soldier, sounds his horn and waits before opening the door and getting off from the truck. The soldier gets his rifle ready.  
+11:20 — The front driver stops and the subsequent drivers follow, they are between the Mad Beers. The front driver, a soldier, sounds his horn and waits before opening the door and getting off from the truck. The soldier gets his rifle ready.  
   
 Tom Katz, one of the Mad Beers seems anxious which appears as sweating and fidgeting of their rifle.  
   
@@ -61,8 +58,7 @@ Soldier: <Yes, but you need to get out of the road. This is a dangerous zone.>
   
 Nelu: [Clenching teeth] <Vermin…!>  
   
-11:23  
-Nelu’s birthmark glows and she raises her pistol to aim it at the soldier’s upper body, she fires the pistol and incapacitates him.[^1] Nelu screams in anger and the Mad Beers take it as a signal to fire and so they did. The Mad Beers had their rifles pointed at the windows of each truck, estimating the positions of the soldiers inside. No movement detected from inside the trucks.  
+11:23 — Nelu’s birthmark glows and she raises her pistol to aim it at the soldier’s upper body, she fires the pistol and incapacitates him.[^1] Nelu screams in anger and the Mad Beers take it as a signal to fire and so they did. The Mad Beers had their rifles pointed at the windows of each truck, estimating the positions of the soldiers inside. No movement detected from inside the trucks.  
   
 Nelu approaches the front truck and figures out the truck’s door lock. Nelu goes around the truck to open the passenger side’s door and pulls out a dead soldier. The dead soldier lies down on the road while Nelu prepares her saber.  
   
@@ -128,8 +124,7 @@ Tom: <Sure. Nelu says block the road with the automobiles!>
   
 The other Mad Beers responded in the same fashion.  
   
-11:31  
-The soldier that was decapitated by Nelu ceased all cerebrum activity. Oskar and Frank found a bottle of wine of the Bery Vine brand.  
+11:31 — The soldier that was decapitated by Nelu ceased all cerebrum activity. Oskar and Frank found a bottle of wine of the Bery Vine brand.  
   
 Oskar: <Oi oi oi, looks like they’re preparing a party. Nelu would like this for sure.>  
   
@@ -143,8 +138,7 @@ Oskar: <I… was thinking we should have our own share.>
   
 Frank: <Oh right…>  
   
-11:34  
-4 other soldiers have ceased all cerebrum activity. Fitz and Gregor found ammunition. Nelu sneaks up on Oskar and Frank.  
+11:34 — 4 other soldiers have ceased all cerebrum activity. Fitz and Gregor found ammunition. Nelu sneaks up on Oskar and Frank.  
   
 Nelu: <What’s this about getting drunk!>  
   
@@ -172,14 +166,11 @@ Oskar: <Hey, grab her!>
   
 Nelu falls unconscious due to intoxication. Gregor instructs Oskar to carry Nelu. The Mad Beers travel away from the location of their attack, continuing onward to the military depot.  
   
-11:50  
-6 Dogelian soldiers are confirmed deceased through cessation of cerebrum activity.  
+11:50 — 6 Dogelian soldiers are confirmed deceased through cessation of cerebrum activity.  
   
-12:30  
-The Mad Beers arrive near the military depot, outside the viewing range of the guard posts and obscured by the trees.  
+12:30 — The Mad Beers arrive near the military depot, outside the viewing range of the guard posts and obscured by the trees.  
   
-12:33  
-The Mad Beers prepare a camp.  
+12:3 — The Mad Beers prepare a camp.  
   
 [^1]: Precognitive event.  
-[^2]: Gregor is referring to **Brujinenko’s experiment on resuscitation** of clinically dead organisms in the year 1120.  
+[^2]: Gregor is referring to **Brujinenko’s experiment on resuscitation** of clinically dead organisms in the year 1120.

@@ -14,15 +14,12 @@ Tats wakes up inside her containment for the very first time. Tats’ first reac
 After that period, Tats looked at her hands and, similar to that of a toddler, began making gestures. Tats then pressed her hands onto the glass containing her and began watching Eepy for the remainder of the day.  
   
 # 26·10·1126  
-04:16  
-Josef Menzel enters the room where Tats and Eepy reside in. He notices that Tats has woken up, he runs medical checks on Eepy. Tats is slapping against the glass, presumed to be distress. Her action turns from slapping to pounding before falling asleep due to an automatic administration of anesthesia.  
+04:16 — Josef Menzel enters the room where Tats and Eepy reside in. He notices that Tats has woken up, he runs medical checks on Eepy. Tats is slapping against the glass, presumed to be distress. Her action turns from slapping to pounding before falling asleep due to an automatic administration of anesthesia.  
   
-15:44  
-Tats wakes up to see Josef absent. Tats stares at Eepy for the remainder of the day.  
+15:44 — Tats wakes up to see Josef absent. Tats stares at Eepy for the remainder of the day.  
   
 # 27·10·1126  
-04:02  
-Josef enters the room and Tats averts her attention from Eepy to Josef. Josef puts his bag on a desk and opens it, revealing the following: documents, blank papers, picture books, and a pen.  
+04:02 — Josef enters the room and Tats averts her attention from Eepy to Josef. Josef puts his bag on a desk and opens it, revealing the following: documents, blank papers, picture books, and a pen.  
   
 Josef approaches the containment for Tats and puts his right hand on the glass. After a pause, Tats responds by pressing her left hand on the same place Josef is pressing. Tats then pressed her right hand and Josef responds by pressing his left hand on where Tats’ right hand is placing.  
   
@@ -39,14 +36,18 @@ Tats and Eepy are now designated ’Kell’ and ’Ren’.
 After Josef establishes their identity, he moves on to his desk to pick up a picture book. Josef moves his chair and places it so that the backrest faces her containment. He sits down and opens the first page of the book, holding it over his head to ensure that Kell is able to view it. Josef begins reading the contents of the book aloud looking up. This goes on for 10 hours with Josef eating and resting in between. When he finishes reading the 6th book to Kell, Josef kneels down beside Kell’s containment. Kell loses consciousness due to the anesthetics.  
   
 # 11·11·1126  
-2 weeks later, Kell has recognized literacy, language, natural sciences, and empathy, all of which are defined by Josef. Whether Kell has understood these concepts is currently unknown at the time of writing.  
-Ren is lying unconscious on the table, but she’s now connected to an armature.[^3]  
   
-09:23  
+---  
+  
+2 weeks after 27·10·1126, Kell has recognized literacy, language, natural sciences, and empathy, all of which are defined by Josef. Whether Kell has understood these concepts is currently unknown at the time of writing.  
+  
+---  
+  
+09:23 — Ren is lying unconscious on the table, but she’s now connected to an armature.[^3]  
+  
 Josef enters the room holding a hammer and places it onto Ren’s table. He then unplugs Ren from the armature and holds Ren’s head in his hands. After that, Josef grabs the hammer and strikes the glass of Kell’s containment. Kell is conscious and has been watching the whole time. After 7 hits, the bottom part of Kell’s containment shatters and liquid begins to spill into a drain. Josef pries the glass to make a bigger opening. Kell is able to slip out with her body lying on her right side, Kell is unable to stand up. Josef grabs Kell’s mask and hastily tries to remove it. Josef successfully removes the mask.  
   
-09:24  
-The liquid is confirmed to be a saline solution consisting of pure water and salt.  
+09:24 — The liquid is confirmed to be a saline solution consisting of pure water and salt.  
   
 Josef: <Kell, breathe! In and out.>  
   
@@ -74,8 +75,7 @@ Josef, Kell, and Ren in Kell’s arms, runs through the facility. The facility i
   
 Josef: <Here, to the left!>  
   
-09:27  
-Josef, Kell, and Ren arrived at an elevator.  
+09:27 — Josef, Kell, and Ren arrived at an elevator.  
   
 Josef: <Step inside, Kell.>  
   

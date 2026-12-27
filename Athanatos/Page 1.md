@@ -16,8 +16,7 @@ IC continues slamming his corpus against the door, sniffling and making erratic 
   
 Officer 1: <This is your warning. Stop banging on the door and lower your voice. Do you understand?>  
   
-08:35  
-The reinforced door can be seen beginning to give way at its hinges and locking mechanism.  
+08:35 — The reinforced door can be seen beginning to give way at its hinges and locking mechanism.  
   
 ---  
   
@@ -31,8 +30,7 @@ Officer 2: <Affirmative. I’ll let the others know.>
   
 Both officers pull out their OC sprays. Officer 2 takes out his handheld transceiver.  
   
-08:36  
-The door bursts open, and IC rapidly approaches Officer 1. Officer 1 deploys his OC spray on IC. IC stumbles, collapses and begins salivating.  
+08:36 — The door bursts open, and IC rapidly approaches Officer 1. Officer 1 deploys his OC spray on IC. IC stumbles, collapses and begins salivating.  
   
 ---  
   
@@ -60,8 +58,7 @@ Officer 2: <Control, this is Shoe-4. Medical assistance is required in Cell-12. 
   
 Prison control: <Copy. The medical team will be on their way.>  
   
-08:38  
-Prison control requests an external ambulance and relays the following to another officer separate from the scene.  
+08:38 — Prison control requests an external ambulance and relays the following to another officer separate from the scene.  
   
 Prison control: <Unit-2, respond.>  
   
@@ -71,8 +68,7 @@ Prison control: <An ambulance is on its way, secure the location and provide ass
   
 Unit-2 Officer: <Understood.>  
   
-08:42  
-The prison’s on-site medical staff arrive at the scene with a gurney. They are designated as Medic 1 and Medic 2. The external ambulance has not yet arrived.  
+08:42 — The prison’s on-site medical staff arrive at the scene with a gurney. They are designated as Medic 1 and Medic 2. The external ambulance has not yet arrived.  
   
 Officer 2: \<Inmate is secure.>  
   
@@ -86,8 +82,7 @@ Medic 1: <We need to readjust the handcuffs. We can’t make him face down.>
   
 Officer 2 and the two medics maintain control of IC while Officer 1 unlocks his restraints. Officer 2 continues holding IC’s arms until the handcuffs have been removed. Officer 1 and Medic 1 then reposition IC’s hands against his chest.  
   
-08:43  
-While the personnel are repositioning IC, he suddenly launches his head towards Officer 1’s face, knocking Officer 1 unconscious. The medics attempt to maintain control of IC but eventually retreat from his immediate reach. Officer 2 remains behind and attempts to restrain IC.  
+08:43 — While the personnel are repositioning IC, he suddenly launches his head towards Officer 1’s face, knocking Officer 1 unconscious. The medics attempt to maintain control of IC but eventually retreat from his immediate reach. Officer 2 remains behind and attempts to restrain IC.  
   
 Medic 2: <Control, this is EMS. Inmate has knocked an officer unconscious. The situation is not secure.>  
   
@@ -97,8 +92,7 @@ Officer 2 pushes IC away and reaches for his baton. IC recovers from the push an
   
 Officer 1 and Officer 2 remain incapacitated at the scene.  
   
-08:46  
-IC tackles Medic 1 and slams him against the wall with considerable force.  
+08:46 — IC tackles Medic 1 and slams him against the wall with considerable force.  
   
 Inmate of Cell-11: <Yo, this is getting serious. Let me out of here, man!>  
   
@@ -108,8 +102,7 @@ Inmate of Cell-11: <He’s biting his ass, man! Get me out!>
   
 A significant portion of Medic 1’s facial tissue has been avulsed by IC. Additionally, Medic 1’s shirt has been torn off as a result of IC’s repeated strikes, exposing his bare chest.  
   
-08:47  
-Three additional officers arrive at the scene alongside Medic 2. They are designated Officer 3, Officer 4, and Officer 5. Medic 2 distributes the protective equipment to the officers, who put on medical gloves, medical masks, and eye protection.  
+08:47 — Three additional officers arrive at the scene alongside Medic 2. They are designated Officer 3, Officer 4, and Officer 5. Medic 2 distributes the protective equipment to the officers, who put on medical gloves, medical masks, and eye protection.  
   
 Officer 5: <What the— what happened here?>  
   
@@ -117,8 +110,7 @@ Officer 3 and Officer 4 tackle IC, attempting to control him. Officer 5 subseque
   
 With IC restrained, Medic 2 approaches the unconscious Medic 1. He checks Medic 1’s breathing and attempts to control the bleeding. Medic 2 moves him away from IC and into a relatively secure location, where he continues tending to his injuries. Medic 1 remains unconscious.  
   
-08:48  
-A red marking appears on Medic 1’s chest. The marking does not resemble a birthmark or bruise. Its texture appears unchanged, its coloration is uniform, and its shade of red appears to be burgundy.  
+08:48 — A red marking appears on Medic 1’s chest. The marking does not resemble a birthmark or bruise. Its texture appears unchanged, its coloration is uniform, and its shade of red appears to be burgundy.  
   
 Medic 1 suddenly lunges forward and strikes his head against Medic 2’s, disorienting him.  
   
@@ -140,14 +132,12 @@ Applying pressure to the neck using a knee, particularly when restraining someon
   
 Officer 5 finishes securing IC and helps the other officers restrain Medic 1. Medic 1 is pinned down by pressure applied to his throat, arms, and lower body.  
   
-08:49  
-IC suddenly breaks free from Officer 5’s restraint and stands up. Simultaneously, Medic 2 regains consciousness.  
+08:49 — IC suddenly breaks free from Officer 5’s restraint and stands up. Simultaneously, Medic 2 regains consciousness.  
   
 IC attacks Officer 5 while Medic 2 tackles Officer 4, who is restraining Medic 1 alongside Officer 3. The resulting struggle disrupts the officers’ attempts to maintain control of both infected individuals. IC and Medic 2 strike, kick, and bite the officers.  
   
 IC kicks Officer 5 in the stomach.  
   
-08:50  
 Officer 5 collapses from internal bleeding, apparently caused by the force of IC’s kick to his abdomen.  
   
 Officer 3: <Officer down! Officer down!>  
